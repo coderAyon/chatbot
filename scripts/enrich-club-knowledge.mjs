@@ -4,13 +4,14 @@ const knowledgePath = new URL("../data/knowledge.json", import.meta.url);
 const knowledge = JSON.parse(await readFile(knowledgePath, "utf8"));
 
 // Load fetched GBCDC API data
-const executivesData = JSON.parse(await readFile(new URL("../scratch/api_data_executives.json", import.meta.url), "utf8")).data || [];
-const advisoryData = JSON.parse(await readFile(new URL("../scratch/api_data_advisory.json", import.meta.url), "utf8")).data || [];
-const mentorsData = JSON.parse(await readFile(new URL("../scratch/api_data_mentors.json", import.meta.url), "utf8")).data || [];
-const eventsData = JSON.parse(await readFile(new URL("../scratch/api_data_events.json", import.meta.url), "utf8")).data?.items || [];
-const coursesData = JSON.parse(await readFile(new URL("../scratch/api_data_courses.json", import.meta.url), "utf8")).data?.items || [];
-const noticesData = JSON.parse(await readFile(new URL("../scratch/api_data_notices.json", import.meta.url), "utf8")).data?.items || [];
-const newsData = JSON.parse(await readFile(new URL("../scratch/api_data_news.json", import.meta.url), "utf8")).data?.items || [];
+const gbcdcSnapshot = (file) => new URL(`../data/gbcdc-snapshot/${file}`, import.meta.url);
+const executivesData = JSON.parse(await readFile(gbcdcSnapshot("api_data_executives.json"), "utf8")).data || [];
+const advisoryData = JSON.parse(await readFile(gbcdcSnapshot("api_data_advisory.json"), "utf8")).data || [];
+const mentorsData = JSON.parse(await readFile(gbcdcSnapshot("api_data_mentors.json"), "utf8")).data || [];
+const eventsData = JSON.parse(await readFile(gbcdcSnapshot("api_data_events.json"), "utf8")).data?.items || [];
+const coursesData = JSON.parse(await readFile(gbcdcSnapshot("api_data_courses.json"), "utf8")).data?.items || [];
+const noticesData = JSON.parse(await readFile(gbcdcSnapshot("api_data_notices.json"), "utf8")).data?.items || [];
+const newsData = JSON.parse(await readFile(gbcdcSnapshot("api_data_news.json"), "utf8")).data?.items || [];
 
 const gbcdc = {
   name: "Gono Bishwabidyalay Career Development Club",

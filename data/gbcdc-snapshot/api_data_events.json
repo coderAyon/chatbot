@@ -1,0 +1,863 @@
+{
+  "success": true,
+  "statusCode": 200,
+  "data": {
+    "items": [
+      {
+        "_id": "6ab6d8483c3db4eed136bcda",
+        "title": "Make Your CV, Shape Your Caree",
+        "slug": "make-your-cv-shape-your-caree",
+        "date": "September 16, 2026",
+        "time": "1:00 PM - 4:00 PM",
+        "location": "206 Seminar Room",
+        "attendees": 50,
+        "description": "The seminar will focus on how to create a professional CV, effectively highlight your skills and achievements, and make your CV stand out in the competitive job market.",
+        "content": "Make Your CV, Shape Your Career — Successfully Completed! 🎯\nGono Bishwabidyalay Career Development Club (GBCDC), in collaboration with Shomvob I সম্ভব,  successfully organized the seminar “Make Your CV, Shape Your Career.”\nThe session was a part of CV writing competition 2.0 and focused on helping students understand the essentials of creating a professional, impactful, and career-oriented CV, while equipping them with practical insights to present their skills and experiences effectively.\nWe extend our sincere appreciation to the speaker, organizers, volunteers, and enthusiastic participants for their valuable contributions in making the session a meaningful success.\nTogether, we take another step towards empowering students with the skills and confidence to shape their careers.\nOrganized by:\nGono Bishwabidyalay Career Development Club (GBCDC)",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790367801/gbcdc/events/afvd3nyxayq8wtffhfze.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 50,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Seminar",
+        "eventType": "Offline",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/photo?fbid=122252166956110928",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367801/gbcdc/events/afvd3nyxayq8wtffhfze.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367803/gbcdc/events/wao9vxzjc10ttcpfpcfs.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367804/gbcdc/events/b82m9nt7dsfgdygthndt.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367805/gbcdc/events/mamkltwmxzlcvkh83fcf.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367806/gbcdc/events/z7c9oapcsaiw5b9iaibh.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367807/gbcdc/events/nzjbrrwvscuagmd4pnml.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367808/gbcdc/events/sc5ebg220si0mrbbkuj3.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367809/gbcdc/events/etnrvktjaglsyn9poi6q.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367810/gbcdc/events/hgakiwvtpkawhta7ayok.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790367812/gbcdc/events/ropz4run23ywjxw9wj1f.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "Al-Amin",
+            "designation": "General Manager- Head of HR Operations",
+            "role": "Keynote Speaker",
+            "company": "Shomvob Technologies Limited",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790349512/gbcdc/speakers/n6msjmjwlibgfewxyzqq.jpg",
+            "social": "https://www.linkedin.com/in/al-amin-57942b120/",
+            "bio": ""
+          }
+        ],
+        "guests": [
+          {
+            "name": "Tania Ahmed Tonni",
+            "designation": "Assistant Professor Department of Pharmacy",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790313973/gbcdc/speakers/qy1bvvczx84s1vwmxtai.jpg",
+            "social": "",
+            "bio": ""
+          },
+          {
+            "name": "Md. Abu Rayhan",
+            "designation": "Lecturer Department of BMB",
+            "role": "Chief Guest",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790314079/gbcdc/speakers/rixbb5airwtz6n0j3q2a.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "organizerType": "Collaboration",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "Collaboration",
+        "organizations": [
+          {
+            "name": "Somvob",
+            "logo": "https://res.cloudinary.com/udgavkiw/image/upload/v1787737310/gbcdc/collaborators/sdfgh0icaox5ykrwk5u3.png",
+            "website": "https://shomvob.com/",
+            "role": "Career Platform"
+          }
+        ],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "HelpCircle",
+            "title": "1-on-1 Mentorship",
+            "description": "Direct feedback from guest speakers"
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          }
+        ],
+        "featured": true,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T20:23:36.229Z",
+        "updatedAt": "2026-09-25T20:29:14.764Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab6a0ddd93e4b4fb2794e08",
+        "title": "Higher Studies in South Korea – Research Opportunities and Career Pathways",
+        "slug": "higher-studies-in-south-korea-research-opportunities-and-career-pathways",
+        "date": "September 3, 2026",
+        "time": "1:00 PM",
+        "location": "B-316 Room",
+        "attendees": 100,
+        "description": "An insightful seminar on \"𝗛𝗶𝗴𝗵𝗲𝗿 𝗦𝘁𝘂𝗱𝗶𝗲𝘀 𝗶𝗻 𝗦𝗼𝘂𝘁𝗵 𝗞𝗼𝗿𝗲𝗮 – 𝗥𝗲𝘀𝗲𝗮𝗿𝗰𝗵 𝗢𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝗶𝗲𝘀 𝗮𝗻𝗱 𝗖𝗮𝗿𝗲𝗲𝗿 𝗣𝗮𝘁𝗵𝘄𝗮𝘆𝘀\"! 🇰🇷🎓\n\n𝗞𝗲𝘆𝗻𝗼𝘁𝗲 𝗦𝗽𝗲𝗮𝗸𝗲𝗿: 𝗗𝗿. 𝗝𝗮𝗸𝗶𝗿 𝗛𝗼𝘀𝘀𝗮𝗶𝗻 𝗜𝗺𝗿𝗮𝗻\nLecturer, Department of Medical Physics and Biomedical Engineering\nM.Sc. & Ph.D. in Medical Physics, Kookmin University\nSouth Korea Fully Funded Scholarship Recipient",
+        "content": "𝗔 𝗦𝘂𝗰𝗰𝗲𝘀𝘀𝗳𝘂𝗹 𝗦𝗲𝗺𝗶𝗻𝗮𝗿 𝗼𝗻 𝗛𝗶𝗴𝗵𝗲𝗿 𝗦𝘁𝘂𝗱𝗶𝗲𝘀 𝗶𝗻 𝗦𝗼𝘂𝘁𝗵 𝗞𝗼𝗿𝗲𝗮 🇰🇷\nWe are delighted to share the successful completion of our seminar “Higher Studies in South Korea: With Research Opportunities and Career Pathways”, organized by Gono Bishwabidyalay Career Development Club (GBCDC).\nThe session was an insightful journey into the opportunities, pathways, and possibilities of pursuing higher education and building a career in South Korea. 🇰🇷\nA heartfelt thank you to our Keynote Speaker, Dr. Jakir Hossain Imran, for sharing his valuable experiences, insights, and guidance with the students.\nOur sincere appreciation to everyone who joined us and made the session truly meaningful. Your enthusiasm and participation made this event a success! 💚\nHere’s to more opportunities, more learning, and more dreams turning into reality. 🚀\nGBCDC — Connecting Students with Opportunities. 💚",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790353607/gbcdc/events/jrujpowphcnvnycq2ill.jpg",
+        "status": "Past",
+        "category": "Seminar",
+        "eventType": "Offline",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/GonoBishwabidyalayCareerDevelopmentClub/posts/pfbid02bZX7Jowk6H7n9J7gAFDNZhKVLrHVzZcaVWSXJ7C6A8ZZcSmR3fYtXWNRG32eqHWCl",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353607/gbcdc/events/jrujpowphcnvnycq2ill.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353610/gbcdc/events/apsuyvdusnbl4inorqe5.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353612/gbcdc/events/gekaoyji56etojonkerw.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353614/gbcdc/events/vfs4t9rxvrrrwuqathng.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353617/gbcdc/events/dxazrqlpdyjrk6wll65j.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353620/gbcdc/events/idtijhi4frztufnn1ew4.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353622/gbcdc/events/jlzpxkotyifkrbcjtpdp.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353626/gbcdc/events/bb0kx48o5dj19xycls5d.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "Dr. Jakir Hossain Imran",
+            "designation": "Lecturer Department of MBPME",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790349951/gbcdc/speakers/tqinnpvzisz0r1vsqnch.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "guests": [
+          {
+            "name": "Professor Dr. Md. Salahuddin",
+            "designation": "Professor & Head Department of MBPME",
+            "role": "Honorable Guest",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790349717/gbcdc/speakers/tvc54g8yrbtlskmipw0c.jpg",
+            "social": "",
+            "bio": ""
+          },
+          {
+            "name": "Tania Ahmed Tonni",
+            "designation": "Assistant Professor Department of Pharmacy",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790313973/gbcdc/speakers/qy1bvvczx84s1vwmxtai.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          }
+        ],
+        "featured": true,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T16:27:09.765Z",
+        "updatedAt": "2026-09-25T22:07:29.717Z",
+        "__v": 0,
+        "imagePosition": {
+          "x": 50,
+          "y": 50,
+          "zoom": 1
+        },
+        "statusRank": 3
+      },
+      {
+        "_id": "6a881ba0a0bf6dd650895257",
+        "slug": "the-volunteer-playbook",
+        "__v": 0,
+        "attendees": 100,
+        "category": "Webinar",
+        "content": "Gono Bishwabidyalay Career Development Club (GBCDC) successfully hosted “The Volunteer Playbook” — an insightful session dedicated to empowering our volunteers with the knowledge, skills, and direction needed to take meaningful steps toward their professional journey. 🎯\n🎙️ Session Led By:\nMD. Abrar Faiyaj Khan Tanim \nHR Secretary, GBCDC\nThe session focused on understanding the volunteer roadmap, upcoming club activities, skill development and the role of volunteering in building a successful career.\nThrough meaningful discussions and practical insights, our volunteers gained a clearer perspective on how their journey with GBCDC can help them learn, grow, connect, and lead. 🌱\nGono Bishwabidyalay Career Development Club (GBCDC)\nBuilding Skills. Creating Opportunities. Shaping Careers.",
+        "createdAt": "2026-08-21T09:34:26.206Z",
+        "date": "August 7, 2026",
+        "description": "The session focused on understanding the volunteer roadmap, upcoming club activities, skill development and the role of volunteering in building a successful career.\n\nThrough meaningful discussions and practical insights, our volunteers gained a clearer perspective on how their journey with GBCDC can help them learn, grow, connect, and lead. .",
+        "featured": true,
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790322219/gbcdc/events/pwylcrhxdxkrvsknqnmj.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790322220/gbcdc/events/jstlnwk5x5kawgdbj9qd.jpg"
+        ],
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790322219/gbcdc/events/pwylcrhxdxkrvsknqnmj.jpg",
+        "location": "Google Meet (Online)",
+        "published": true,
+        "registrationDeadline": "",
+        "registrationLink": "",
+        "speakers": [
+          {
+            "name": "MD. Abrar Faiyaj Khan",
+            "designation": "HR Secretary",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay Career Development Club",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790315228/gbcdc/speakers/dyuc21ulm3y7r2ctzyfp.jpg",
+            "social": "https://www.linkedin.com/in/md-abrar-faiyaj-khan/",
+            "bio": ""
+          }
+        ],
+        "status": "Past",
+        "time": "9:00 AM - 7:00 PM",
+        "title": "The Volunteer Playbook",
+        "updatedAt": "2026-09-25T07:44:16.689Z",
+        "highlights": [
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          },
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "Briefcase",
+            "title": "Career Guidance",
+            "description": "Portfolio review & industry insights"
+          }
+        ],
+        "eventType": "Online",
+        "meetingLink": "",
+        "order": 4,
+        "platform": "Google Meet",
+        "facebookUrl": "https://www.facebook.com/share/p/1FXEHMjKmg/",
+        "guests": [
+          {
+            "name": "Bidita Chowdhury",
+            "designation": "President",
+            "role": "Special Guest",
+            "company": "Gono Bishwabidyalay Career Development Club",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790314244/gbcdc/speakers/ni0wor73dxpjl1wuftvo.png",
+            "social": "https://www.linkedin.com/in/bidita-chowdhury-1a600a438/",
+            "bio": ""
+          },
+          {
+            "name": "Mehrab Hossain",
+            "designation": "General Seretary",
+            "role": "Workshop Trainer",
+            "company": "Gono Bishwabidyalay Career Development Club",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790314546/gbcdc/speakers/crnrp2beovy74qkjs56d.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "organizations": [],
+        "organizedBy": "Self",
+        "organizedWith": "None",
+        "organizerType": "Self",
+        "organizers": [],
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab8a622c2c941ca000d7251",
+        "title": "GBian Success Story Season - 01 Episode - 02",
+        "slug": "gbian-success-story-season-01-episode-02",
+        "date": "October 19, 2024",
+        "time": "8:00 PM",
+        "location": "Facebook Live (Online)",
+        "attendees": 50,
+        "description": "\"GBian Success Story'\nArranged by The Gono Bishwabidyalay career Development Club-(GBCDC)",
+        "content": "Our 2nd Episode of 'GBian Success Story' show; Season-1 will be held on 19th October, 2024 at 8:00 PM\nPlatform: Facebook Live\n\nMeet our GBian of Episode- 2\nMohiuddin Khan Shourav, PhD\nOptical Engineer\nCenter for Magnetic Resonance Research (CMRR)\nDept. of Neuroscience\nUniversity of Minnesota, Minneapolis, MN 55414\nBSc - Gono Bishwabidyalay- Medical Physics and Biomedical Engineering (3rd Batch)",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790486049/gbcdc/events/ex2slxml96rvtx1qgnjp.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 49,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Workshop",
+        "eventType": "Online",
+        "platform": "Facebook Live",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/photo.php?fbid=122165097410110928&type=3",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790486049/gbcdc/events/ex2slxml96rvtx1qgnjp.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "Mohiuddin Khan Shourav",
+            "designation": "Former Student",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790320159/gbcdc/speakers/jizsgkrcazo5wj7qtbcz.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "guests": [],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-27T05:14:10.604Z",
+        "updatedAt": "2026-09-27T05:14:10.604Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab8a3eac2c941ca000d6ff5",
+        "title": "GBian Success Story Season - 01",
+        "slug": "gbian-success-story-season-01",
+        "date": "May 15, 2024",
+        "time": "8:00 PM",
+        "location": "Google Meet (Online)",
+        "attendees": 50,
+        "description": "\"GBian Success Story'\nArranged by The Gono Bishwabidyalay career Development Club-(GBCDC)\n",
+        "content": "Successfully Completed\n\"GBian Success story \"\nStudents From different department of Gono Bishwabidyalay joined the session.\n",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790485480/gbcdc/events/ghtrjazxwcihabjw2qww.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 63,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Seminar",
+        "eventType": "Online",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/photo/?fbid=122143376684110928",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790485480/gbcdc/events/ghtrjazxwcihabjw2qww.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790485481/gbcdc/events/xjmnqi6k09l6l51mql73.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "MD. Abdul Khalek",
+            "designation": "Former Student",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790320008/gbcdc/speakers/otrpgglss5vhsdcckyii.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "guests": [],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          },
+          {
+            "icon": "HelpCircle",
+            "title": "1-on-1 Mentorship",
+            "description": "Direct feedback from guest speakers"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-27T05:04:42.752Z",
+        "updatedAt": "2026-09-27T05:04:56.588Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab6ed6c20bda273521a3ea9",
+        "title": "Email Communication",
+        "slug": "email-communication",
+        "date": "June 18, 2026",
+        "time": "9:00 PM",
+        "location": "Zoom (Online)",
+        "attendees": 100,
+        "description": "Our first session, Email Communication Workshop, will focus on the fundamentals of professional email writing, email etiquette, and effective communication skills that are essential for academic, organizational, and professional success.\n",
+        "content": "Skill Vision 2026– Season 1, Episode 1 Successfully Completed.\n\nThe first episode of Skill Vision 2026 has been successfully completed.The session on Email Communication provided valuable insights into professional email writing, email etiquette, and effective communication practices.\n\nA heartfelt thanks to our respected Advisor, Rubaet Toha for conducting the session and sharing his valuable knowledge and experience.\n\nWe would also like to express our sincere gratitude to our Advisors, Executive Members, General Members, and Volunteers for their presence, active participation, and support throughout the session.\n\nThis is just the beginning of our Skill Vision 2026 journey. More skill-based workshops, seminars, and training sessions are coming in the upcoming episodes.",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790373224/gbcdc/events/s3wooajcvz2ek0b8j5hy.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 54,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Seminar",
+        "eventType": "Online",
+        "platform": "Zoom",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/photo/?fbid=122243146088110928",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790373224/gbcdc/events/s3wooajcvz2ek0b8j5hy.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790373226/gbcdc/events/lwmfqlavswukroyqot1p.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "Rubaet Toha",
+            "designation": "Advisor",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay Career Development Club",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790320712/gbcdc/speakers/o5l2gan5qgmkfuvqdmqk.jpg",
+            "social": "https://www.linkedin.com/in/rubaettoha/",
+            "bio": ""
+          }
+        ],
+        "guests": [],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          },
+          {
+            "icon": "HelpCircle",
+            "title": "1-on-1 Mentorship",
+            "description": "Direct feedback from guest speakers"
+          },
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T21:53:48.336Z",
+        "updatedAt": "2026-09-25T21:54:29.528Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab6eb7a20bda273521a3ccb",
+        "title": "How to Organize a Program",
+        "slug": "how-to-organize-a-program",
+        "date": "May 8, 2025",
+        "time": "1:00 PM - 2:00 PM",
+        "location": "332 IQAC Conference Hall",
+        "attendees": 80,
+        "description": "Develop your skills in event management through real experience.\nJoin our exclusive session, “How to Organize a Program,” with Hasib Mir, Former President & Lifetime Advisor of GBCDC, and gain practical insights into planning and executing impactful events.",
+        "content": "Gono Bishwabidyalay Career Development Club এর উদ্যোগে অনুষ্ঠিত হলো একটি ইনফরমেটিভ ওয়ার্কশপ – “How to Organize a Program”.\nস্পিকার হিসেবে উপস্থিত ছিলেন ক্লাবের সাবেক সভাপতি ও আজীবন উপদেষ্টা হাসিব মির ভাই।\nতাঁর বাস্তব অভিজ্ঞতা ও দিকনির্দেশনা আমাদেরকে শেখালো কীভাবে সফলভাবে একটি প্রোগ্রাম পরিকল্পনা, সমন্বয় ও বাস্তবায়ন করা যায়।\nএই সেশনটি ভবিষ্যতের নেতৃত্ব ও আয়োজকদের জন্য ছিল অত্যন্ত অনুপ্রেরণাদায়ক।\nধন্যবাদ হাসিব ভাইকে চমৎকার এই ওয়ার্কশপের জন্য এবং সকল অংশগ্রহণকারীদের, যারা ওয়ার্কশপটিকে সফল করেছেন।",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790372724/gbcdc/events/s2hm1wpbmhucetffzjax.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 47,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Seminar",
+        "eventType": "Offline",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/GonoBishwabidyalayCareerDevelopmentClub/posts/pfbid0vCbHAExwTAwtNEsnfKzK3UfrXfhXN7ouvvk4G5LsSJbRdM4j5ziCpK4aZiVurpp8l",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372724/gbcdc/events/s2hm1wpbmhucetffzjax.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372725/gbcdc/events/alhqpvlzachn1mlouoqn.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372726/gbcdc/events/buebfug43omz1ixivnkc.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372727/gbcdc/events/nugg0hz6t48ja2uihggm.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "Advocate Hasib Mir",
+            "designation": "Legal Consultant & Club Advisor",
+            "role": "Guest of Honor",
+            "company": "Supreme Court of Bangladesh",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790316454/gbcdc/speakers/dpts0lxqrtxbrzsmgfhd.jpg",
+            "social": "https://linkedin.com",
+            "bio": ""
+          }
+        ],
+        "guests": [],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "HelpCircle",
+            "title": "1-on-1 Mentorship",
+            "description": "Direct feedback from guest speakers"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T21:45:30.591Z",
+        "updatedAt": "2026-09-25T21:45:30.591Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab6e98c20bda273521a3a64",
+        "title": "Learn the tools that matter",
+        "slug": "learn-the-tools-that-matter",
+        "date": "May 12-13, 2025",
+        "time": "8:30 PM",
+        "location": "Google Meet (Online)",
+        "attendees": 50,
+        "description": "Organized by GBCDC (Gono Bishwabidyalay Career Development Club)\nWhether it's assignments, presentations, or office tasks—MS Office skills are essential everywhere! That’s why GBCDC is bringing you a 2-day online workshop to boost your skills!",
+        "content": "MS OFFICE WORKSHOP\n🖥️ \"Learn the tools that matter\"\n\n📌 Organized by GBCDC (Gono Bishwabidyalay Career Development Club)\nWhether it's assignments, presentations, or office tasks—MS Office skills are essential everywhere! That’s why GBCDC is bringing you a 2-day online workshop to boost your skills!\n\n📅 Date: 12 & 13 May, 2025\n🕗 Time: 8:30 PM\n🌐 Platform: Google Meet\n\nDay 1: Microsoft Word & PowerPoint\nDay 2: Microsoft Excel\n\n🎤 Speaker:\nMD Sakhwat Hossen\nFounder & Trainer, Sakhwat’s IT\n\nThis workshop is completely free and open to all.\nA perfect opportunity for students and beginners to learn practical tools!",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790372230/gbcdc/events/hwpj98hpe0dd4l1gqfyg.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 35,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Workshop",
+        "eventType": "Online",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/GonoBishwabidyalayCareerDevelopmentClub/posts/pfbid02hfoD8GJdirHgNjma2bLKczF4NvtwWhAPVBEfoineKZ7R8onfNVoA8jZjJHtmq9Ysl",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372230/gbcdc/events/hwpj98hpe0dd4l1gqfyg.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372231/gbcdc/events/hxnzt23sa4r1j54hvt3t.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372232/gbcdc/events/znkh51l7bxdcgecpfmeg.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790372233/gbcdc/events/te7fjdgd4sdofwuchpao.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "MD Sakhwat Hossen",
+            "designation": "Founder and Trainer",
+            "role": "Keynote Speaker",
+            "company": "Sakhawat's IT",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790371895/gbcdc/speakers/cr35gl9vfrpojsdggzrv.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "guests": [],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          },
+          {
+            "icon": "HelpCircle",
+            "title": "1-on-1 Mentorship",
+            "description": "Direct feedback from guest speakers"
+          },
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "Gift",
+            "title": "Resource Kit",
+            "description": "Learning materials & exclusive tools"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T21:37:16.160Z",
+        "updatedAt": "2026-09-25T21:37:16.160Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab6de8d20bda273521a30ff",
+        "title": "CV Writing & Professionalism in the Workplace Workshop",
+        "slug": "cv-writing-professionalism-in-the-workplace-workshop",
+        "date": "May 14, 2025",
+        "time": "11:00 AM - 2:00 PM",
+        "location": "332 IQAC Conference Hall",
+        "attendees": 80,
+        "description": "Successfully  Completed The Workshop  on \"CV  writing & professionalism in workplace \"",
+        "content": "Sharpen Your Career Edge!\n“CV Writing & Professionalism in the Workplace Workshop” Organized by Gono Bishwabidyalay Career Development Club (GBCDC)\nAre you ready to take the next step towards your professional growth?\nJoin our exclusive workshop designed to help you build a powerful resume and develop essential workplace professionalism. The session will be facilitated by Md. Masum Chowdhury, General Manager – Sales & Marketing at Asiatic Laboratories PLC.\nDate: 14 May, 2025\nTime: 11:00 AM – 2:00 PM\nVenue: IQAC Conference Hall, 2nd Floor, A Block\nRegistration Fee: 100 BDT",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790369405/gbcdc/events/dghttfcsuqeve6immbpw.jpg",
+        "imagePosition": {
+          "x": 50,
+          "y": 26,
+          "zoom": 1
+        },
+        "status": "Past",
+        "category": "Workshop",
+        "eventType": "Offline",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/GonoBishwabidyalayCareerDevelopmentClub/posts/pfbid0pd15ujgihBLKVHTt9ombfKHfpyp7WeL1Q7xm3bYP72Zbk98khmStUouU1jCuLMSql",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369405/gbcdc/events/dghttfcsuqeve6immbpw.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369406/gbcdc/events/pyiru3bxpzxoz5kxdrid.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369407/gbcdc/events/xfiunakp2nxnxxhz5ycx.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369408/gbcdc/events/a4r80aygiyht9qs7chqw.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369409/gbcdc/events/w7zbo4fbzjlqmq7ydehg.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369410/gbcdc/events/rvhg5vj4jhzyrtlqsnk9.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369411/gbcdc/events/dkeapippqqd48khtmmpq.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369413/gbcdc/events/qax2wfc3rwj1k34cegbx.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369415/gbcdc/events/kt5jl3bdayhhwrsmi7bh.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790369418/gbcdc/events/yq8ux8sjtr8a97lne1av.jpg"
+        ],
+        "speakers": [
+          {
+            "name": "Md. Masum Chowdhury",
+            "designation": "General Manager -Sales & Marketing",
+            "role": "Keynote Speaker",
+            "company": "Asiatic Laboratories PLC",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790371570/gbcdc/speakers/vof87atgz6oh8ovl4zwy.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "guests": [
+          {
+            "name": "Tania Ahmed Tonni",
+            "designation": "Assistant Professor Department of Pharmacy",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790313973/gbcdc/speakers/qy1bvvczx84s1vwmxtai.jpg",
+            "social": "",
+            "bio": ""
+          },
+          {
+            "name": "Professor Dr. Md. Abul Hossain",
+            "designation": "Vice Chancellor",
+            "role": "Honorable Guest",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790314856/gbcdc/speakers/tooetjtnzhugcugb2epx.png",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "organizerType": "Self",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "None",
+        "organizations": [],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          },
+          {
+            "icon": "HelpCircle",
+            "title": "1-on-1 Mentorship",
+            "description": "Direct feedback from guest speakers"
+          },
+          {
+            "icon": "Award",
+            "title": "Verified Certificate",
+            "description": "Digital participation credential"
+          },
+          {
+            "icon": "Coffee",
+            "title": "Free Refreshments",
+            "description": "Snacks and beverages provided"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T20:50:21.019Z",
+        "updatedAt": "2026-09-25T21:26:41.248Z",
+        "__v": 0,
+        "statusRank": 3
+      },
+      {
+        "_id": "6ab69fd5d93e4b4fb2794c7d",
+        "title": "Awareness Orientation on the Prevention of Human Trafficking and Migrant Smuggling",
+        "slug": "awareness-orientation-on-the-prevention-of-human-trafficking-and-migrant-smuggling",
+        "date": "May 3, 2026",
+        "time": "1:00 PM",
+        "location": "206 Seminar Room",
+        "attendees": 15,
+        "description": "A successful awareness orientation on the prevention of human trafficking and migrant smuggling was held today, jointly organized by BRAC Migration Program with Gono Bishwabidyalay Career Development Club.",
+        "content": "A successful awareness orientation on the prevention of human trafficking and migrant smuggling was held today, jointly organized by BRAC Migration Program with Gono Bishwabidyalay Career Development Club.\nThe orientation focused on highlighting the crucial role of youth representatives in creating awareness, promoting safe migration practices, and utilizing social media as an effective platform for spreading awareness and preventing misinformation. Through insightful discussions and expert guidance, participants gained valuable knowledge about the realities and risks associated with irregular migration, as well as the importance of informed decision-making\nThe event was marked by active participation and meaningful engagement, reflecting a collective commitment to fostering social responsibility and building a more informed and aware community.",
+        "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790353314/gbcdc/events/l7ymgpjchcsnu0huvnop.png",
+        "status": "Past",
+        "category": "Seminar",
+        "eventType": "Offline",
+        "platform": "Google Meet",
+        "meetingLink": "",
+        "registrationLink": "",
+        "registrationDeadline": "",
+        "facebookUrl": "https://www.facebook.com/GonoBishwabidyalayCareerDevelopmentClub/posts/pfbid02NViAbGCWJ4XvEmy3kNa6rHMcejK7oQgCLDjiTDVVkFMDSxpfNsHsP432YSsMbqFQl",
+        "gallery": [
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353314/gbcdc/events/l7ymgpjchcsnu0huvnop.png",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353315/gbcdc/events/lplpyaixtwccdnj4hjmb.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353317/gbcdc/events/wfjmrlfcik9wsytdze6j.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353319/gbcdc/events/erw4aqwobg1n37s7rlrt.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353322/gbcdc/events/jwbxjfzzdv2obmfgkywh.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353324/gbcdc/events/l1wbmytxgkuo57jhfnlx.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353327/gbcdc/events/ovdfyczn42ujbj4fbn63.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353330/gbcdc/events/z3pxikje10fqli7cwajd.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353332/gbcdc/events/cnruxz06npro4m6prfjw.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353336/gbcdc/events/ptmixyrpgj33t10i1wgr.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353341/gbcdc/events/wq6uogsbphow45hbt7nz.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353345/gbcdc/events/rumjjkfbxmyiewr8vcjs.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353349/gbcdc/events/m7nycaddv36o0z75xqkw.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353353/gbcdc/events/zqsv6ifwovoaloejtjh6.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353357/gbcdc/events/koayv3tomwbzjgkitanq.jpg",
+          "https://res.cloudinary.com/udgavkiw/image/upload/v1790353362/gbcdc/events/ykwiqf84rexqqyaghdy8.jpg"
+        ],
+        "speakers": [],
+        "guests": [
+          {
+            "name": "Tania Ahmed Tonni",
+            "designation": "Assistant Professor Department of Pharmacy",
+            "role": "Keynote Speaker",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790313973/gbcdc/speakers/qy1bvvczx84s1vwmxtai.jpg",
+            "social": "",
+            "bio": ""
+          },
+          {
+            "name": "Md. Abu Rayhan",
+            "designation": "Lecturer Department of BMB",
+            "role": "Chief Guest",
+            "company": "Gono Bishwabidyalay",
+            "photo": "https://res.cloudinary.com/udgavkiw/image/upload/v1790314079/gbcdc/speakers/rixbb5airwtz6n0j3q2a.jpg",
+            "social": "",
+            "bio": ""
+          }
+        ],
+        "organizerType": "Collaboration",
+        "organizedBy": "Self",
+        "organizers": [],
+        "organizedWith": "Collaboration",
+        "organizations": [
+          {
+            "name": "Brac",
+            "logo": "https://res.cloudinary.com/udgavkiw/image/upload/v1787739186/gbcdc/collaborators/gnlmdyc818zj85i98nv9.png",
+            "website": "https://www.brac.net/",
+            "role": "Community Partner"
+          }
+        ],
+        "highlights": [
+          {
+            "icon": "Laptop",
+            "title": "Hands-on Session",
+            "description": "Live QA & practical exercises"
+          },
+          {
+            "icon": "MessageSquare",
+            "title": "Live Q&A Session",
+            "description": "Interactive panel discussions"
+          }
+        ],
+        "featured": false,
+        "order": 0,
+        "published": true,
+        "createdAt": "2026-09-25T16:22:45.675Z",
+        "updatedAt": "2026-09-25T16:22:45.675Z",
+        "__v": 0,
+        "statusRank": 3
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total": 23,
+      "totalPages": 3,
+      "hasNextPage": true,
+      "hasPrevPage": false
+    },
+    "stats": {
+      "totalEvents": 23,
+      "upcomingCount": 0,
+      "ongoingCount": 0,
+      "pastCount": 23,
+      "categoryCounts": {
+        "Workshop": 6,
+        "Webinar": 1,
+        "Seminar": 16
+      },
+      "yearCounts": {
+        "2023": 1,
+        "2024": 6,
+        "2025": 9,
+        "2026": 7
+      },
+      "availableYears": [
+        "All",
+        "2026",
+        "2025",
+        "2024",
+        "2023"
+      ]
+    }
+  }
+}

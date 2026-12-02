@@ -75,12 +75,10 @@ Open `http://127.0.0.1:5173/`. `npm start` runs both the API and Vite developmen
 ## Data Files
 
 - `data/knowledge.json`: official crawled knowledge.
-- `data/chat-history.json`: chat analytics/history.
-- `data/server-logs.json`: warnings and errors.
-- `data/response-cache.json`: cached answers per knowledge build.
-- `data/conversation-memory.json`: bounded persistent context for up to 100 local conversations.
-- `data/settings.json`: admin-saved crawl settings.
-- `data/crawl-cache/`: resumable 24-hour cache of public official pages.
+- `data/chat-history.json`, `data/server-logs.json`, `data/response-cache.json`, `data/conversation-memory.json`, and `data/settings.json` are local runtime files created as needed; they are excluded from Git to keep private conversations and machine-specific state out of the source repository.
+- `data/crawl-cache/`: 24-hour page cache, pruned to a maximum of 2,500 files / 256 MB.
+- `data/pdf-cache/`: 7-day parsed-PDF cache, pruned to a maximum of 120 files / 64 MB.
+- Image captioning model files are cached outside the project (`%LOCALAPPDATA%/GBKnowledgeAssistant/transformers` on Windows or `~/.cache/gb-knowledge-assistant/transformers` elsewhere). Set `TRANSFORMERS_CACHE` to override this location.
 
 ## Verification
 

@@ -1,8 +1,9 @@
 import http from "node:http";
 import { spawn } from "node:child_process";
-import { copyFile, mkdir, readFile, rename, stat, unlink, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, readdir, rename, stat, unlink, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { basename, dirname, extname, isAbsolute, join, relative, resolve } from "node:path";
+import { homedir } from "node:os";
 import { fileURLToPath } from "node:url";
 import * as cheerio from "cheerio";
 import {
@@ -38,6 +39,8 @@ async function loadLocalEnv() {
 
 await loadLocalEnv();
 await mkdir(DATA_DIR, { recursive: true });
+const transformerCacheDirectory = process.env.TRANSFORMERS_CACHE || defaultTransformersCacheDirectory();
+await pruneAbandonedModelDownloads(transformerCacheDirectory);
 
 const port = Number(process.env.PORT || 8787);
 const host = process.env.HOST || "0.0.0.0";
@@ -331,12 +334,15 @@ async function readJson(url, fallback) {
 async function writeJsonAtomicUnsafe(url, value) {
   const targetPath = fileURLToPath(url);
   const tmpPath = join(dirname(targetPath), `.${basename(targetPath)}.${process.pid}.${Date.now()}.tmp`);
-  await writeFile(tmpPath, JSON.stringify(value, null, 2));
   try {
-    await rename(tmpPath, targetPath);
-  } catch (error) {
-    if (process.platform !== "win32" || !["EPERM", "EACCES", "EEXIST"].includes(error.code)) throw error;
-    await copyFile(tmpPath, targetPath);
+    await writeFile(tmpPath, JSON.stringify(value, null, 2));
+    try {
+      await rename(tmpPath, targetPath);
+    } catch (error) {
+      if (process.platform !== "win32" || !["EPERM", "EACCES", "EEXIST"].includes(error.code)) throw error;
+      await copyFile(tmpPath, targetPath);
+    }
+  } finally {
     await unlink(tmpPath).catch(() => {});
   }
 }
@@ -374,7 +380,13 @@ async function logServerEvent(item) {
 function cleanConversationTurns(turns = []) {
   return turns
     .filter((item) => item && ["user", "assistant"].includes(item.role) && String(item.text || "").trim())
-    .map((item) => ({ role: item.role, text: String(item.text).trim().slice(0, 6000) }));
+    .map((item) => ({
+      role: item.role,
+      text: String(item.text).trim().slice(0, 6000),
+      ...(Array.isArray(item.attachmentTitles) && item.attachmentTitles.length
+        ? { attachmentTitles: item.attachmentTitles.map((title) => String(title || "").slice(0, 200)).filter(Boolean).slice(0, 15) }
+        : {}),
+    }));
 }
 
 function cleanConversationEntities(entities = {}) {
@@ -468,10 +480,14 @@ function rememberConversation(sessionId, turns) {
   });
 }
 
-function rememberConversationExchange(sessionId, history, message, answer) {
+function rememberConversationExchange(sessionId, history, message, answer, attachmentTitles = []) {
   const turns = cleanConversationTurns(history);
   if (!sameConversationTurn(turns.at(-1), { role: "user", text: message })) turns.push({ role: "user", text: message });
-  turns.push({ role: "assistant", text: answer });
+  turns.push({
+    role: "assistant",
+    text: answer,
+    ...(attachmentTitles.length ? { attachmentTitles: attachmentTitles.slice(0, 15) } : {}),
+  });
   rememberConversation(sessionId, turns);
 }
 
@@ -647,11 +663,33 @@ async function getImageCaptioner() {
   if (!imageCaptionerPromise) {
     imageCaptionerPromise = (async () => {
       const { pipeline, env } = await import("@huggingface/transformers");
-      env.cacheDir = process.env.TRANSFORMERS_CACHE || "./data/model-cache";
+      env.cacheDir = transformerCacheDirectory;
       return pipeline("image-to-text", process.env.IMAGE_CAPTION_MODEL || "Xenova/vit-gpt2-image-captioning");
     })();
   }
   return imageCaptionerPromise;
+}
+
+function defaultTransformersCacheDirectory() {
+  if (process.env.LOCALAPPDATA) return join(process.env.LOCALAPPDATA, "GBKnowledgeAssistant", "transformers");
+  return join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "gb-knowledge-assistant", "transformers");
+}
+
+async function pruneAbandonedModelDownloads(directory, olderThanMs = 24 * 60 * 60 * 1000) {
+  let entries;
+  try {
+    entries = await readdir(directory, { withFileTypes: true });
+  } catch {
+    return;
+  }
+  const cutoff = Date.now() - olderThanMs;
+  await Promise.all(entries.map(async (entry) => {
+    const entryPath = join(directory, entry.name);
+    if (entry.isDirectory()) return pruneAbandonedModelDownloads(entryPath, olderThanMs);
+    if (!entry.isFile() || !/\.tmp(?:\.|$)/i.test(entry.name)) return;
+    const details = await stat(entryPath).catch(() => null);
+    if (details?.mtimeMs < cutoff) await unlink(entryPath).catch(() => {});
+  }));
 }
 
 async function captionImage(buffer, mimeType = "image/png") {
@@ -727,7 +765,7 @@ function rememberSessionAttachments(sessionId, attachments) {
   const current = attachmentSessions.get(sessionId)?.items || [];
   const next = [...readable, ...current]
     .filter((item) => item.text || item.visualCaption || item.error)
-    .slice(0, 6)
+    .slice(0, 15)
     .map((item) => ({
       ...item,
       data: undefined,
@@ -3776,7 +3814,7 @@ function getOriginalTopicUserTurn(history = [], currentMessage = "") {
   const clean = previousConversation(history, currentMessage).filter((item) => item?.role && item?.text);
   for (let i = clean.length - 1; i >= 0; i--) {
     const item = clean[i];
-    if (item.role === "user" && !isFollowupFormatInstruction(item.text)) {
+    if (item.role === "user" && !isFollowupFormatInstruction(item.text) && !isEllipticalFollowup(item.text)) {
       return item;
     }
   }
@@ -4186,13 +4224,40 @@ async function handleFollowupFormatRequest({ message, history, knowledge, sessio
   };
 }
 
-function isContextualFollowup(question) {
-  const q = normalizeQuestion(question);
+function isEllipticalFollowup(question) {
+  const q = normalizeQuestion(question).replace(/[?!.,;:]+$/g, "").trim();
+  const raw = String(question || "").trim();
+  const unqualifiedContactRequest =
+    /\b(?:phone|mobile|cell|call|contact|email|mail)\b/i.test(q) &&
+    !/\b(?:of|for|from|about|department|teacher|faculty|person|candidate|him|her|his|their|it|that|this|tar|tahr|or|oder|unar|unir)\b/i.test(q);
   return (
     isFollowupFormatInstruction(q) ||
-    asksContactDetail(q) ||
-    /\b(his|her|their|that|this|profile|details|tar|or|oder|etar|eitar|oitar|about|career|future|job|scope|waiver|scholarship|eligibility|qualification|kobe|shuru|start|dates?|timing)\b/i.test(q)
+    (asksContactDetail(q) && (unqualifiedContactRequest || /^(?:number|phone|mobile|email|contact)(?:\s+(?:dao|dau|please|ta|koto))?$/i.test(q))) ||
+    /^(?:and|also|then|so|same|again|another|more|what\s+about|how\s+about|what\s+next|which\s+one|why\s+is\s+that|how\s+come)\b/i.test(q) ||
+    /^(?:in|for|on|about|of|to|with)\s+(?:the\s+)?[\p{L}\p{N}&.+-]+$/iu.test(q) ||
+    /\b(?:it|its|that|this|they|them|he|she|him|her|his|their|these|those|one|etar|eitar|oitar|tar|tahr|or|oder|oderer|unar|unir|uni|same)\b/i.test(q) ||
+    /^(?:why|how|then\s+what|what\s+next|which\s+one|example|details|summary|source|link|name|fee|cost|price|date|time|number|phone|mobile|email|contact)(?:\s+(?:is|about|dao|dau|please|ta|ki|koto|kivabe|keno|dibe|dau))?$/i.test(q) ||
+    /^(?:তাহলে|আর|আরও|আবার|কেন|কিভাবে|কীভাবে|এরপর|এবার|এটা|এটির|ওটা|ওটির|সেটা|সেটির|তার|তাঁর|ওনার|এক্ষেত্রে|সেক্ষেত্রে|একইভাবে|উদাহরণ|বিস্তারিত|সারাংশ|নম্বর|ফোন|ইমেইল)(?:\s|$)/u.test(raw)
   );
+}
+
+function isContextualFollowup(question, history = []) {
+  const q = normalizeQuestion(question);
+  return (
+    isEllipticalFollowup(question) ||
+    /\b(profile|details|about|career|future|job|scope|waiver|scholarship|eligibility|qualification|kobe|shuru|start|dates?|timing)\b/i.test(q) ||
+    (history.length > 0 && /^(?:and|also|then|so|same|again|another|more|why|how|what about|how about|what next|which one)\b/i.test(q))
+  );
+}
+
+function hasActiveAttachmentContext(history = [], question = "") {
+  if (!isEllipticalFollowup(question)) return false;
+  const clean = previousConversation(history, question).filter((item) => item?.role && item?.text);
+  const groups = conversationExchangeGroups(clean);
+  if (!groups.length) return false;
+  let rootIndex = groups.length - 1;
+  while (rootIndex > 0 && isEllipticalFollowup(groups[rootIndex].userText)) rootIndex -= 1;
+  return groups.slice(rootIndex).some((group) => group.turns.some((turn) => turn.attachmentTitles?.length));
 }
 
 function previousConversation(history = [], message = "") {
@@ -4254,6 +4319,22 @@ function contactRecords(knowledge) {
       profileUrl: role.source,
       sourceTitle: role.sourceTitle || role.title,
       kind: "role",
+    });
+  }
+  const executiveSource = gbcdcSources.executive.url;
+  for (const executive of knowledge.clubs?.gbcdc?.executives || []) {
+    records.push({
+      name: executive.name,
+      designation: executive.position || "Executive Member",
+      department: executive.department || "Gono University",
+      phone: executive.social?.phone || "",
+      email: executive.social?.email || "",
+      source: executiveSource,
+      profileUrl: executiveSource,
+      sourceTitle: "GBCDC Executive Committee",
+      kind: "club-executive",
+      session: executive.session || "",
+      aliases: [executive.position, executive.session].filter(Boolean),
     });
   }
   return dedupePeople(records);
@@ -4419,27 +4500,35 @@ function activePersonRecord(entity, knowledge) {
   if (!entity?.name) return null;
   const records = contactRecords(knowledge);
   const profileUrl = String(entity.profileUrl || "").toLowerCase();
-  return (
-    records.find((record) => profileUrl && String(record.profileUrl || record.source || "").toLowerCase() === profileUrl) ||
-    records.find(
-      (record) =>
-        normalizeQuestion(cleanPersonName(record.name)) === normalizeQuestion(cleanPersonName(entity.name)) &&
-        (!entity.department || displayDepartmentName(record.department).toLowerCase() === displayDepartmentName(entity.department).toLowerCase()),
-    ) ||
-    null
+  const normalizedName = normalizeQuestion(cleanPersonName(entity.name));
+  const exactRecord = records.find(
+    (record) =>
+      normalizeQuestion(cleanPersonName(record.name)) === normalizedName &&
+      (!entity.department || displayDepartmentName(record.department).toLowerCase() === displayDepartmentName(entity.department).toLowerCase()),
   );
+  if (exactRecord) return exactRecord;
+
+  // Club members share one official committee URL, so use it only as a fallback
+  // when it identifies a single record rather than selecting an arbitrary member.
+  const urlMatches = records.filter(
+    (record) => profileUrl && String(record.profileUrl || record.source || "").toLowerCase() === profileUrl,
+  );
+  return urlMatches.length === 1 ? urlMatches[0] : null;
 }
 
-function directActivePersonAnswer(question, knowledge, entity) {
+function directActivePersonAnswer(question, knowledge, entity, history = []) {
   const q = normalizeQuestion(question);
   const asksProfile = /\b(profile|details|info|about|chino|cheno|know|ke|tar|tader|oder|his|her|qualification|education|designation|position|department|research)\b/i.test(q);
   if (!asksContactDetail(question) && !asksProfile) return null;
+  if (!isEllipticalFollowup(question)) return null;
 
   const records = contactRecords(knowledge);
   if (directClubAnswer(question, knowledge)) return null;
   if (findPeople(question, records, knowledge).length || matchedDepartmentFromQuestion(question, knowledge)) return null;
   const person = activePersonRecord(entity, knowledge);
   if (!person) return null;
+  const priorTurns = previousConversation(history, question).slice(-10);
+  if (priorTurns.length && !priorTurns.some((turn) => exactNameMentioned(turn.text, person.name))) return null;
   if (asksContactDetail(question)) return formatContactRecords(question, [person]);
 
   const name = cleanPersonName(person.name);
@@ -7325,9 +7414,8 @@ function indexedPageRecords(knowledge) {
 }
 
 function searchPages(question, knowledge, history = []) {
-  const recentText = (isContextualFollowup(question) || isConversationalIntent(question))
-    ? previousConversation(history, question)
-        .slice(-3)
+  const recentText = (isContextualFollowup(question, history) || isConversationalIntent(question))
+    ? relevantConversationHistory(question, history, 8)
         .map((item) => item.text)
         .join(" ")
     : "";
@@ -7687,6 +7775,7 @@ function aiSystemInstruction(question) {
   return (
     `You are GB Knowledge Assistant, a capable conversational AI for Gono Bishwabidyalay students. Use the supplied official context and conversation for university-specific facts, and answer ordinary general-knowledge or academic questions normally. For a clear basic question, answer the exact question in the first sentence, explain it at the user's level, and give one useful example when it improves understanding; do not divert to Gono-specific information unless asked. ` +
     `Infer the user's real intent from fragments, common typos, shorthand, omitted words, and conversation context. Silently repair obvious wording mistakes. If one interpretation is clearly most likely, answer it directly; ask one short clarification only when two materially different interpretations remain plausible. ` +
+    `Use the latest complete exchange as the active topic. Resolve short follow-ups, pronouns, and omitted subjects against it; use older exchanges only when they continue that same thread or clearly match the question. When the user starts a self-contained new topic, answer it on its own and do not drag in an older topic. ` +
     `Keep continuity with earlier turns, remember which person/program/topic pronouns refer to, and sound natural rather than like a search engine or form. ${languageHint} ` +
     academicHint +
     codingHint +
@@ -7702,16 +7791,75 @@ function aiSystemInstruction(question) {
   );
 }
 
-function aiContextText(contexts = []) {
-  return contexts
-    .slice(0, 6)
-    .map((item, index) => `[${index + 1}] ${item.title}\nURL: ${item.url || ""}\n${item.visualCaption ? `Visual description: ${item.visualCaption}\n` : ""}${item.text || ""}`)
+function excerptForPrompt(question, context, maxChars) {
+  const fullText = [context.text || "", context.visualCaption ? `Visual description: ${context.visualCaption}` : ""]
+    .filter(Boolean)
+    .join("\n")
+    .trim();
+  if (fullText.length <= maxChars) return fullText;
+
+  const terms = expandedTerms(question).filter((term) => term.length > 2);
+  if (!terms.length || wantsAttachmentSummary(question)) return `${fullText.slice(0, maxChars)} …`;
+
+  const lines = fullText
+    .split(/\n|(?<=[.!?])\s+/)
+    .map((line, index) => ({ line: cleanExtractedText(line), index }))
+    .filter((item) => item.line.length > 8)
+    .map((item) => ({
+      ...item,
+      score: terms.reduce((score, term) => score + (item.line.toLowerCase().includes(term) ? term.length : 0), 0),
+    }));
+  const ranked = lines.filter((item) => item.score > 0).sort((a, b) => b.score - a.score || a.index - b.index);
+  if (!ranked.length) return `${fullText.slice(0, maxChars)} …`;
+
+  const selected = [];
+  let used = 0;
+  for (const item of ranked) {
+    const line = item.line.slice(0, maxChars);
+    if (used + line.length + 1 > maxChars && selected.length) continue;
+    selected.push(item);
+    used += line.length + 1;
+    if (used >= maxChars) break;
+  }
+  return selected.sort((a, b) => a.index - b.index).map((item) => item.line).join("\n");
+}
+
+function selectPromptContexts(question, contexts = [], maxChars = 48_000) {
+  const selected = contexts.slice(0, 15);
+  if (!selected.length) return [];
+  const totalChars = selected.reduce((total, item) => total + String(item.text || "").length + String(item.visualCaption || "").length, 0);
+  if (totalChars <= maxChars) return selected;
+
+  const perContextBudget = Math.max(1, Math.floor(maxChars / selected.length));
+  return selected.map((item) => ({ ...item, text: excerptForPrompt(question, item, perContextBudget), visualCaption: "" }));
+}
+
+function aiContextText(contexts = [], question = "") {
+  return selectPromptContexts(question, contexts)
+    .map((item, index) => `[${index + 1}] ${item.title || "Attachment"}\nURL: ${item.url || ""}\n${item.text || item.visualCaption || ""}`)
     .join("\n\n");
 }
 
 function aiUserPrompt(question, contexts, history = []) {
   const historyText = relevantConversationHistory(question, history, 24).map((item) => `${item.role}: ${item.text}`).join("\n");
-  return `Conversation:\n${historyText || "(none)"}\n\nQuestion: ${question}\n\nOfficial context:\n${aiContextText(contexts) || "(none)"}`;
+  return `Conversation:\n${historyText || "(none)"}\n\nQuestion: ${question}\n\nOfficial context:\n${aiContextText(contexts, question) || "(none)"}`;
+}
+
+function conversationExchangeGroups(turns) {
+  const groups = [];
+  let current = null;
+  for (const turn of turns) {
+    if (turn.role === "user") {
+      if (current) groups.push(current);
+      current = { userText: turn.text, turns: [turn] };
+    } else if (current) {
+      current.turns.push(turn);
+    } else {
+      groups.push({ userText: "", turns: [turn] });
+    }
+  }
+  if (current) groups.push(current);
+  return groups;
 }
 
 function relevantConversationHistory(question, history = [], limit = 24) {
@@ -7720,29 +7868,55 @@ function relevantConversationHistory(question, history = [], limit = 24) {
     .map((item, index) => ({ role: item.role === "assistant" ? "assistant" : "user", text: String(item.text), index }));
   if (clean.length <= limit) return clean;
 
-  const anchorCount = Math.min(4, Math.floor(limit / 6));
-  const anchors = clean.slice(0, anchorCount);
-  const anchorIndexes = new Set(anchors.map((item) => item.index));
-  const recentCount = Math.min(12, Math.ceil(limit / 2));
-  const recent = clean.slice(-recentCount);
-  const queryTerms = new Set(expandedTerms(question).filter((term) => term.length > 2));
-  const relevant = clean
-    .slice(0, -recentCount)
-    .map((item) => {
-      const itemTerms = new Set(expandedTerms(item.text));
-      let score = 0;
-      for (const term of queryTerms) if (itemTerms.has(term) || item.text.toLowerCase().includes(term)) score += term.length;
-      if (item.role === "user") score += 1;
-      return { ...item, score };
-    })
-    .filter((item) => item.score > 1)
-    .sort((a, b) => b.score - a.score || b.index - a.index)
-    .filter((item) => !anchorIndexes.has(item.index))
-    .slice(0, Math.max(0, limit - recent.length - anchors.length));
+  const groups = conversationExchangeGroups(clean);
+  const selected = new Set();
+  const selectedTurnCount = () => [...selected].reduce((total, index) => total + groups[index].turns.length, 0);
+  const addGroup = (index) => {
+    if (index < 0 || index >= groups.length || selected.has(index)) return;
+    if (selectedTurnCount() + groups[index].turns.length <= limit) selected.add(index);
+  };
 
-  return [...anchors, ...relevant, ...recent]
-    .filter((item, index, items) => items.findIndex((candidate) => candidate.index === item.index) === index)
-    .sort((a, b) => a.index - b.index)
+  // Keep complete recent exchanges together so the model sees what each reply
+  // was answering, not a detached assistant paragraph or user fragment.
+  const recentBudget = Math.min(12, Math.ceil(limit / 2));
+  let recentTurns = 0;
+  for (let index = groups.length - 1; index >= 0; index -= 1) {
+    const size = groups[index].turns.length;
+    if (recentTurns && recentTurns + size > recentBudget) break;
+    addGroup(index);
+    recentTurns += size;
+  }
+
+  // For a short follow-up, retain the root exchange and the chain of replies
+  // that led here even when it has fallen outside the recent window.
+  if (isEllipticalFollowup(question) && groups.length) {
+    let rootIndex = groups.length - 1;
+    while (rootIndex > 0 && isEllipticalFollowup(groups[rootIndex].userText)) rootIndex -= 1;
+    addGroup(rootIndex);
+    for (let index = groups.length - 1; index > rootIndex; index -= 1) addGroup(index);
+  }
+
+  const queryTerms = new Set(expandedTerms(question).filter((term) => term.length > 2));
+  const relevant = groups
+    .map((group, index) => {
+      const combinedText = group.turns.map((turn) => turn.text).join(" ");
+      const itemTerms = new Set(expandedTerms(combinedText));
+      let score = 0;
+      for (const term of queryTerms) if (itemTerms.has(term) || combinedText.toLowerCase().includes(term)) score += term.length;
+      if (group.userText) score += 2;
+      return { index, score };
+    })
+    .filter((item) => item.score > 2 && !selected.has(item.index))
+    .sort((a, b) => b.score - a.score || b.index - a.index);
+  for (const item of relevant) {
+    if (selectedTurnCount() >= limit) break;
+    addGroup(item.index);
+  }
+
+  return [...selected]
+    .sort((a, b) => a - b)
+    .flatMap((index) => groups[index].turns)
+    .slice(-limit)
     .map(({ role, text }) => ({ role, text }));
 }
 
@@ -8838,7 +9012,7 @@ function isUniversityInquiry(message, knowledge, history = []) {
 
   // If this is a follow-up or format modification, check conversation history
   if (Array.isArray(history) && history.length > 0) {
-    if (isFollowupFormatInstruction(t) || isContextualFollowup(t)) {
+    if (isFollowupFormatInstruction(t) || isContextualFollowup(t, history)) {
       const origUser = getOriginalTopicUserTurn(history, t);
       if (origUser && origUser.text && origUser.text !== t && isUniversityInquiry(origUser.text, knowledge, [])) {
         return true;
@@ -9076,7 +9250,8 @@ async function handleGbAiQuestion(message, attachments = [], history = [], sessi
   }
 
   systemInstruction +=
-    `\n\nAnswer the actual question first. For a clear everyday or basic academic question, give a direct answer in simple language, then add a short explanation or example only when useful. Infer obvious spelling mistakes, shorthand, and Banglish phrasing from context; do not ask the student to restate a question whose meaning is clear. Keep general knowledge distinct from verified Gono-specific facts, and never invent university policy or live updates.`;
+    `\n\nUse the latest complete exchange in the conversation as the active topic. Resolve fragments, pronouns, and omitted subjects against that topic; consult older turns when they are part of the same follow-up chain. If the student asks a complete new question, switch topics cleanly. Never make the student repeat details already present in the conversation. ` +
+    `Answer the actual question first. For a clear everyday or basic academic question, give a direct answer in simple language, then add a short explanation or example only when useful. Infer obvious spelling mistakes, shorthand, and Banglish phrasing from context; do not ask the student to restate a question whose meaning is clear. Keep general knowledge distinct from verified Gono-specific facts, and never invent university policy or live updates.`;
 
   if (options.voiceInput) {
     systemInstruction +=
@@ -9111,9 +9286,9 @@ async function handleGbAiQuestion(message, attachments = [], history = [], sessi
   }
 
   let userPrompt = "";
-  const recentHistory = (history || []).slice(-6).filter((h) => h?.role && h?.text);
+  const recentHistory = relevantConversationHistory(message, history || [], 24);
   if (recentHistory.length > 0) {
-    userPrompt += "### Previous Conversation:\n";
+    userPrompt += "### Relevant Previous Conversation (oldest to newest; use it to resolve references and follow-ups):\n";
     for (const turn of recentHistory) {
       userPrompt += `${turn.role === "assistant" ? "GB AI" : "Student"}: ${turn.text}\n`;
     }
@@ -9122,7 +9297,7 @@ async function handleGbAiQuestion(message, attachments = [], history = [], sessi
 
   if (hasAttachments) {
     userPrompt += "### Uploaded Screenshot(s) / Document(s) Content:\n";
-    attachments.forEach((att, idx) => {
+    selectPromptContexts(message, attachments).forEach((att, idx) => {
       userPrompt += `[Attachment ${idx + 1}: ${att.title || "image"}]\n`;
       if (att.visualCaption) userPrompt += `Visual Scene: ${att.visualCaption}\n`;
       if (att.text) userPrompt += `Extracted Text (OCR):\n${att.text.trim()}\n`;
@@ -9288,6 +9463,12 @@ async function handleChat(req, res) {
   const uploadedAttachments = hasAttachments ? await extractAttachments(body.attachments) : [];
   if (hasAttachments) rememberSessionAttachments(sessionId, uploadedAttachments);
   const storedAttachments = sessionAttachments(sessionId);
+  const useStoredAttachments =
+    !hasAttachments &&
+    storedAttachments.length > 0 &&
+    (attachmentQuestionRelevance(message, storedAttachments) > 0 || hasActiveAttachmentContext(history, message));
+  const contextualAttachments = hasAttachments ? uploadedAttachments : useStoredAttachments ? storedAttachments : [];
+  const hasContextAttachments = contextualAttachments.length > 0;
 
   const imageRefinement = !hasAttachments ? isImageRefinementOrFollowup(message, history) : null;
 
@@ -9302,7 +9483,7 @@ async function handleChat(req, res) {
 
   // GB AI mode or Live Web Search query: Image creation if requested or refinement, otherwise University Routing, Web Search or Academic Solver
   if (body.medium === "gb-ai" || wantsWebSearch) {
-    const isImageRequest = !hasAttachments && (body.mode === "image" || isImageCreationIntent(message) || Boolean(imageRefinement));
+    const isImageRequest = !hasContextAttachments && (body.mode === "image" || isImageCreationIntent(message) || Boolean(imageRefinement));
     if (isImageRequest) {
       const imageResponse = await handleImageGeneration(message, sessionId, history);
       rememberConversationExchange(sessionId, history, message, imageResponse.text);
@@ -9321,16 +9502,16 @@ async function handleChat(req, res) {
         isGbAi: true,
       });
       if (formatResult) {
-        rememberConversationExchange(sessionId, history, message, formatResult.text);
+        rememberConversationExchange(sessionId, history, message, formatResult.text, contextualAttachments.map((item) => item.title));
         return json(res, 200, formatResult);
       }
     }
 
     // Check if question is a university inquiry in GB AI mode (when not explicitly requesting live web search)
-    const isUniv = !hasAttachments && !wantsWebSearch && isUniversityInquiry(message, knowledge, history);
+    const isUniv = !hasContextAttachments && !wantsWebSearch && isUniversityInquiry(message, knowledge, history);
     if (isUniv) {
       let univResult = directAnswer(message, knowledge, previousHistory);
-      if (!univResult) univResult = directActivePersonAnswer(message, knowledge, conversationEntity(sessionId, "person"));
+      if (!univResult) univResult = directActivePersonAnswer(message, knowledge, conversationEntity(sessionId, "person"), previousHistory);
       if (!univResult) {
         const contexts = searchPages(message, knowledge, history);
         if (contexts.length > 0) {
@@ -9363,17 +9544,21 @@ async function handleChat(req, res) {
           sources: univResult.sources || [],
           suggestions: univResult.suggestions || followupSuggestions(message, univResult).slice(0, 3),
         };
+        const resolvedPerson = resolvedPersonFromExchange(message, univResult, knowledge);
+        if (resolvedPerson) setConversationEntity(sessionId, "person", resolvedPerson);
         rememberConversationExchange(sessionId, history, message, respPayload.text);
         return json(res, 200, respPayload);
       }
     }
 
-    const aiResponse = await handleGbAiQuestion(message, uploadedAttachments, history, sessionId, {
+    const aiResponse = await handleGbAiQuestion(message, contextualAttachments, history, sessionId, {
       webSearch: wantsWebSearch,
       voiceInput: body.voiceInput === true,
       voiceLanguage: ["auto", "bn-BD", "en-US"].includes(body.voiceLanguage) ? body.voiceLanguage : "auto",
     });
-    rememberConversationExchange(sessionId, history, message, aiResponse.text);
+    const resolvedPerson = resolvedPersonFromExchange(message, aiResponse, knowledge);
+    if (resolvedPerson) setConversationEntity(sessionId, "person", resolvedPerson);
+    rememberConversationExchange(sessionId, history, message, aiResponse.text, contextualAttachments.map((item) => item.title));
     return json(res, 200, aiResponse);
   }
 
@@ -9387,8 +9572,6 @@ async function handleChat(req, res) {
   }
 
   await loadResponseCache();
-  const useStoredAttachments =
-    !hasAttachments && storedAttachments.length > 0 && attachmentQuestionRelevance(message, storedAttachments) > 0;
   const skipCache =
     previousHistory.length > 0 ||
     hasAttachments ||
@@ -9399,7 +9582,7 @@ async function handleChat(req, res) {
     asksProgramDetail(message) ||
     isGeneralAcademicQuestion(message) ||
     isConversationalIntent(message) ||
-    (previousHistory.length > 0 && isContextualFollowup(message));
+    (previousHistory.length > 0 && isContextualFollowup(message, previousHistory));
   const key = cacheKey(message, knowledge, previousHistory);
   const cached = skipCache ? null : responseCache.get(key);
   if (cached) {
@@ -9437,7 +9620,7 @@ async function handleChat(req, res) {
   const isConversational = isConversationalIntent(message);
   const hasDeterministicGpaEligibility = isStatedAdmissionEligibilityQuestion(message);
   if (!result && (!isConversational || hasDeterministicGpaEligibility)) result = directAnswer(message, knowledge, previousHistory);
-  if (!result && !isConversational) result = directActivePersonAnswer(message, knowledge, conversationEntity(sessionId, "person"));
+  if (!result && !isConversational) result = directActivePersonAnswer(message, knowledge, conversationEntity(sessionId, "person"), previousHistory);
   if (!result && !isConversational && (asksContactDetail(message) || asksPersonIdentity(message))) {
     result = { text: notVerifiedText(message), sources: [], mode: "not_found" };
   }
@@ -9445,7 +9628,7 @@ async function handleChat(req, res) {
   const useOfficialRetrieval =
     explicitlyRequestsGonoContext(message) ||
     requiresVerifiedStructuredAnswer(message, history) ||
-    (isContextualFollowup(message) && previousHistory.length > 0) ||
+    (isContextualFollowup(message, previousHistory) && previousHistory.length > 0) ||
     isConversational;
   const contexts = result || !useOfficialRetrieval ? [] : searchPages(message, knowledge, history);
 
@@ -9462,7 +9645,7 @@ async function handleChat(req, res) {
     }
   }
 
-  const allowGeneralAnswer = !result && (!useOfficialRetrieval || isGeneralAcademicQuestion(message) || isContextualFollowup(message) || isConversational);
+  const allowGeneralAnswer = !result && (!useOfficialRetrieval || isGeneralAcademicQuestion(message) || isContextualFollowup(message, previousHistory) || isConversational);
   if (!result && !contexts.length && !allowGeneralAnswer) {
     result = { text: notVerifiedText(message), sources: [], mode: "not_found" };
   }
@@ -9512,7 +9695,7 @@ async function handleChat(req, res) {
   result.suggestions = (result.suggestions?.length ? result.suggestions : followupSuggestions(message, result)).slice(0, 3);
   const resolvedPerson = resolvedPersonFromExchange(message, result, knowledge);
   if (resolvedPerson) setConversationEntity(sessionId, "person", resolvedPerson);
-  rememberConversationExchange(sessionId, history, message, result.text);
+  rememberConversationExchange(sessionId, history, message, result.text, contextualAttachments.map((item) => item.title));
 
   if (!skipCache) {
     responseCache.set(key, result);
@@ -9876,6 +10059,8 @@ export {
   resolveConversationHistory,
   prefersBanglish,
   relevantConversationHistory,
+  selectPromptContexts,
+  hasActiveAttachmentContext,
   resolvedPersonFromExchange,
   requiresVerifiedStructuredAnswer,
   cleanImagePromptText,

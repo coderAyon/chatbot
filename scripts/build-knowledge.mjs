@@ -1,4 +1,4 @@
-import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
+import { mkdir, readFile, readdir, rename, stat, unlink, writeFile } from "node:fs/promises";
 import { load } from "cheerio";
 import { createHash } from "node:crypto";
 
@@ -16,7 +16,61 @@ async function loadLocalEnv() {
   }
 }
 
+async function pruneJsonCache(directory, { maxAgeMs, maxEntries, maxBytes }) {
+  let entries;
+  try {
+    entries = await readdir(directory, { withFileTypes: true });
+  } catch {
+    return;
+  }
+
+  const now = Date.now();
+  const retainedCandidates = [];
+  let removedCount = 0;
+  let removedBytes = 0;
+  for (const entry of entries) {
+    if (!entry.isFile() || !entry.name.endsWith(".json")) continue;
+    const path = `${directory}/${entry.name}`;
+    const details = await stat(path).catch(() => null);
+    if (!details) continue;
+    if (now - details.mtimeMs > maxAgeMs) {
+      await unlink(path).then(() => {
+        removedCount += 1;
+        removedBytes += details.size;
+      }).catch(() => {});
+      continue;
+    }
+    retainedCandidates.push({ path, size: details.size, mtimeMs: details.mtimeMs });
+  }
+
+  retainedCandidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
+  let retainedCount = 0;
+  let retainedBytes = 0;
+  for (const candidate of retainedCandidates) {
+    if (retainedCount >= maxEntries || retainedBytes + candidate.size > maxBytes) {
+      await unlink(candidate.path).then(() => {
+        removedCount += 1;
+        removedBytes += candidate.size;
+      }).catch(() => {});
+      continue;
+    }
+    retainedCount += 1;
+    retainedBytes += candidate.size;
+  }
+
+  if (removedCount) {
+    console.log(`Pruned ${removedCount} expired/excess cache files from ${directory} (${(removedBytes / 1024 / 1024).toFixed(1)} MB).`);
+  }
+}
+
 await loadLocalEnv();
+
+const pageCachePolicy = { maxAgeMs: 24 * 60 * 60 * 1000, maxEntries: 2500, maxBytes: 256 * 1024 * 1024 };
+const pdfCachePolicy = { maxAgeMs: 7 * 24 * 60 * 60 * 1000, maxEntries: 120, maxBytes: 64 * 1024 * 1024 };
+await Promise.all([
+  pruneJsonCache("data/crawl-cache", pageCachePolicy),
+  pruneJsonCache("data/pdf-cache", pdfCachePolicy),
+]);
 
 const defaultSite = "https://gonouniversity.edu.bd/";
 const sourceUrl = normalizeBaseUrl(process.env.OFFICIAL_SITE_URL || defaultSite);
@@ -816,6 +870,8 @@ for (let index = 0; index < recoveryUrls.length; index += recoveryConcurrency) {
   console.log(`Recovery pass ${Math.min(index + batch.length, recoveryUrls.length)}/${recoveryUrls.length}`);
 }
 
+await pruneJsonCache("data/crawl-cache", pageCachePolicy);
+
 function pdfTextQuality(text) {
   if (!text) return "none";
   const suspicious = (text.match(/[\\{}<>]/g) || []).length;
@@ -949,6 +1005,8 @@ for (let index = 0; index < uniqueDocuments.length; index += pdfConcurrency) {
   documentsWithText.push(...(await Promise.all(batch.map((document) => extractPdfDocument(document)))));
   console.log(`Parsed PDFs ${Math.min(index + batch.length, uniqueDocuments.length)}/${uniqueDocuments.length}`);
 }
+
+await pruneJsonCache("data/pdf-cache", pdfCachePolicy);
 
 const uniqueFaculty = mergePeople(faculty);
 const uniqueRoles = Array.from(new Map(roles.map((item) => [item.key, item])).values());

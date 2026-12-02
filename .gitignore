@@ -18,7 +18,15 @@ scratch/
 data/.*.tmp
 data/*.tmp
 data/crawl-cache/
+data/pdf-cache/
 data/model-cache/
+
+# Local runtime state and private conversation history
+data/chat-history.json
+data/conversation-memory.json
+data/response-cache.json
+data/server-logs.json
+data/settings.json
 
 # OS generated files
 .DS_Store

@@ -1,0 +1,348 @@
+{
+  "success": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "_id": "6ab782dc5e16bb627663fe10",
+      "name": "Professor Dr. Md. Abul Hossain",
+      "title": "Vice-Chancellor",
+      "designation": "Vice-Chancellor",
+      "initials": "PD",
+      "department": "Gono Bishwabidyalay",
+      "session": "1st Executive Committee",
+      "type": "Chief Advisor",
+      "isChairman": true,
+      "expertise": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790411480/gbcdc/advisory/sxkavny5n1gsuzh1rs8g.png",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T08:31:24.424Z",
+      "updatedAt": "2026-09-26T10:29:46.001Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab783eb5e16bb627663ff6e",
+      "name": "Md. Fuad Hossain",
+      "title": "Dean",
+      "designation": "Dean",
+      "initials": "MF",
+      "department": "Faculty of Health Sciences",
+      "session": "2nd Executive Committee",
+      "type": "Faculty Advisor",
+      "isChairman": false,
+      "expertise": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 7,
+        "zoom": 1.05
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790411751/gbcdc/advisory/fzoh10mcvzajdrkbpevz.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T08:35:55.209Z",
+      "updatedAt": "2026-09-26T10:23:58.457Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab78fbe04414e273f1eed3c",
+      "name": "Md. Fuad Hossain",
+      "title": "Dean",
+      "designation": "Dean",
+      "initials": "MF",
+      "department": "Faculty of Health Sciences",
+      "session": "1st Executive Committee",
+      "type": "Faculty Advisor",
+      "track": "",
+      "isChairman": false,
+      "expertise": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 7,
+        "zoom": 1.05
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790411751/gbcdc/advisory/fzoh10mcvzajdrkbpevz.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T09:26:22.395Z",
+      "updatedAt": "2026-09-26T10:43:24.373Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab79e4d70dfea9e27d56696",
+      "name": "Adv Hasib Mir",
+      "title": "Alumni",
+      "designation": "Alumni",
+      "initials": "AH",
+      "department": "Law",
+      "session": "2nd Executive Committee",
+      "type": "Advisor",
+      "isChairman": false,
+      "expertise": [
+        "Founding President of GBCDC",
+        "Established official club constitution"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/hasib-mir-418b52206",
+        "facebook": "https://www.facebook.com/hasib.mir.314375",
+        "email": "hasibmir21@gmail.com",
+        "phone": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787679794/gbcdc/executives/ctxs8zeopijnnkrywi9g.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T10:28:29.858Z",
+      "updatedAt": "2026-09-26T10:54:57.174Z",
+      "__v": 0,
+      "achievements": [],
+      "bio": ""
+    },
+    {
+      "_id": "6ab79e7170dfea9e27d566d9",
+      "name": "Saifullah Mansur",
+      "title": "Alumni",
+      "designation": "Alumni",
+      "initials": "SM",
+      "department": "Microbiology",
+      "session": "2nd Executive Committee",
+      "type": "Advisor",
+      "isChairman": false,
+      "expertise": [
+        "Authored and curated inaugural GBCDC publications"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 18,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/saifullah-mansur-b53122304?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+        "facebook": "https://www.facebook.com/share/1BMB7Mxk6a/?mibextid=wwXIfr",
+        "email": "saifullah4july2000@gmail.com"
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787719045/gbcdc/executives/jagc7ivepyskk5rkrjpe.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T10:29:05.641Z",
+      "updatedAt": "2026-09-26T10:29:05.641Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7abf845eb4a367e5759b7",
+      "name": "Sheikh Muhammad Redwan",
+      "title": "Alumni",
+      "designation": "Alumni",
+      "initials": "SM",
+      "department": "Law",
+      "session": "3rd Executive Committee",
+      "type": "Advisor",
+      "isChairman": false,
+      "expertise": [
+        "Strategic operations lead"
+      ],
+      "bio": "Striving to break the limits",
+      "achievements": [
+        "Strategic operations lead"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 100,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/s-m-redwan-ahmed-988a99211",
+        "facebook": "https://www.facebook.com/SheikhMuhammadRedwan",
+        "email": "sheikhredwan20@gmail.com",
+        "phone": "01858330706"
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787689627/gbcdc/executives/ufozlsaajbobnwbdneir.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:26:48.992Z",
+      "updatedAt": "2026-09-26T11:26:48.992Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7ac1f45eb4a367e5759f8",
+      "name": "Mst Rafia Tasnim Rity",
+      "title": "Alumni",
+      "designation": "Alumni",
+      "initials": "MR",
+      "department": "Law",
+      "session": "3rd Executive Committee",
+      "type": "Advisor",
+      "isChairman": false,
+      "expertise": [
+        "Seminar management support"
+      ],
+      "bio": "Organizing Secretary leading campus events, career summits, and volunteer operations.",
+      "achievements": [
+        "Seminar management support"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/sakib-reza-tasni-59a641339",
+        "facebook": "https://www.facebook.com/share/1e4dabBaMj/",
+        "email": "tasnimrity25@gmail.com",
+        "phone": "01788248165"
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787677471/gbcdc/executives/zfputximdb3t1ki06l4y.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:27:27.499Z",
+      "updatedAt": "2026-09-26T11:27:34.592Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7ac8b45eb4a367e575a99",
+      "name": "Adv Hasib Mir",
+      "title": "Alumni",
+      "designation": "Alumni",
+      "initials": "AH",
+      "department": "Law",
+      "session": "3rd Executive Committee",
+      "type": "Lifetime Advisor",
+      "isChairman": false,
+      "expertise": [
+        "Founding President of GBCDC",
+        "Established official club constitution"
+      ],
+      "bio": "Founding President of GBCDC, spearheading club formalization and institutional vision.",
+      "achievements": [
+        "Founding President of GBCDC",
+        "Established official club constitution"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/hasib-mir-418b52206",
+        "facebook": "https://www.facebook.com/hasib.mir.314375",
+        "email": "hasibmir21@gmail.com",
+        "phone": "01795-290744"
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787679794/gbcdc/executives/ctxs8zeopijnnkrywi9g.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:29:15.720Z",
+      "updatedAt": "2026-09-26T11:29:15.720Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7aca245eb4a367e575aae",
+      "name": "Rubaet Toha",
+      "title": "Alumni",
+      "designation": "Alumni",
+      "initials": "RT",
+      "department": "EEE",
+      "session": "3rd Executive Committee",
+      "type": "Advisor",
+      "isChairman": false,
+      "expertise": [
+        "2nd Committee Leadership & Institutional Growth"
+      ],
+      "bio": "President of the 2nd Executive Committee (2024-2025), leading club expansion and campus career initiatives.",
+      "achievements": [
+        "2nd Committee Leadership & Institutional Growth"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 25,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rubaettoha",
+        "facebook": "https://www.facebook.com/share/19T16Vujnr/",
+        "email": "rubaettoha@gmail.com",
+        "phone": "01730260403"
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787718442/gbcdc/executives/qm2r5hmcczbd3cwn9vgc.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:29:38.190Z",
+      "updatedAt": "2026-09-26T11:29:38.190Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7acd645eb4a367e575ae4",
+      "name": "Md. Fuad Hossain",
+      "title": "Dean",
+      "designation": "Dean",
+      "initials": "MF",
+      "department": "Faculty of Health Sciences",
+      "session": "3rd Executive Committee",
+      "type": "Faculty Advisor",
+      "isChairman": false,
+      "expertise": [],
+      "bio": "",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 7,
+        "zoom": 1.05
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": "",
+        "phone": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790411751/gbcdc/advisory/fzoh10mcvzajdrkbpevz.jpg",
+      "gradient": "from-primary to-emerald-400",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:30:30.031Z",
+      "updatedAt": "2026-09-26T11:30:30.031Z",
+      "__v": 0
+    }
+  ]
+}

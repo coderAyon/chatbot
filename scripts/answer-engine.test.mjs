@@ -4,12 +4,14 @@ import {
   directActivePersonAnswer,
   directAnswer,
   fetchGeneratedImageAsset,
+  hasActiveAttachmentContext,
   mergeConversationHistory,
   prefersBanglish,
   relevantConversationHistory,
   resolveConversationHistory,
   resolvedPersonFromExchange,
   requiresVerifiedStructuredAnswer,
+  selectPromptContexts,
 } from "./api-server.mjs";
 
 test("generated image provider responses are verified before success", async () => {
@@ -889,6 +891,54 @@ test("AI history keeps anchors, relevant older turns, and recent conversation", 
   assert.match(selected.map((item) => item.text).join("\n"), /comparing CSE and EEE/);
   assert.match(selected.map((item) => item.text).join("\n"), /programming and algorithms/);
   assert.match(selected.at(-1).text, /core CSE topics/);
+});
+
+test("AI history keeps the root subject for long follow-up chains without pinning an old topic", () => {
+  const history = [
+    { role: "user", text: "Compare CSE and EEE for software careers." },
+    { role: "assistant", text: "CSE focuses on software; EEE focuses on electrical systems." },
+    ...Array.from({ length: 8 }, (_, index) => [
+      { role: "user", text: `And what about point ${index + 1}?` },
+      { role: "assistant", text: `For point ${index + 1}, CSE and EEE have different career strengths.` },
+    ]).flat(),
+  ];
+  const selected = relevantConversationHistory("Which one is better for programming?", history, 10);
+  const selectedText = selected.map((item) => item.text).join("\n");
+  assert.ok(selected.length <= 10);
+  assert.match(selectedText, /Compare CSE and EEE for software careers/);
+  assert.match(selectedText, /point 8/i);
+  assert.match(selected.at(-1).text, /different career strengths/);
+
+  const changedTopic = [
+    { role: "user", text: "Compare CSE and EEE for software careers." },
+    { role: "assistant", text: "CSE focuses on software; EEE focuses on electrical systems." },
+    ...Array.from({ length: 8 }, (_, index) => [
+      { role: "user", text: `What is dish number ${index + 1}?` },
+      { role: "assistant", text: `Dish number ${index + 1} is a menu entry.` },
+    ]).flat(),
+  ];
+  const independent = relevantConversationHistory("Explain photosynthesis.", changedTopic, 10);
+  assert.doesNotMatch(independent.map((item) => item.text).join("\n"), /Compare CSE and EEE/);
+});
+
+test("attachment context follows short follow-ups and searches across all 15 uploaded files", () => {
+  const history = [
+    { role: "user", text: "Solve the question in these PDFs." },
+    { role: "assistant", text: "I solved the problem from the uploaded PDFs.", attachmentTitles: ["notes-1.pdf", "notes-11.pdf"] },
+  ];
+  assert.equal(hasActiveAttachmentContext(history, "why?"), true);
+  assert.equal(hasActiveAttachmentContext(history, "What is photosynthesis?"), false);
+  const mergedHistory = mergeConversationHistory(history, history);
+  assert.equal(hasActiveAttachmentContext(mergedHistory, "why?"), true);
+
+  const contexts = Array.from({ length: 15 }, (_, index) => ({
+    title: `notes-${index + 1}.pdf`,
+    text: `${Array.from({ length: 50 }, (_, line) => `Document ${index + 1} unrelated study notes section ${line}.`).join("\n")}\n${index === 10 ? "Turing machine concurrency is the requested topic." : "No requested topic in this file."}`,
+  }));
+  const selected = selectPromptContexts("Turing machine concurrency", contexts, 6000);
+  assert.equal(selected.length, 15);
+  assert.ok(selected.reduce((total, item) => total + item.text.length, 0) <= 6000);
+  assert.match(selected[10].text, /Turing machine concurrency is the requested topic/);
 });
 
 test("cost and tuition fee inquiries correctly identify program fee and never trigger clarification", () => {

@@ -1,0 +1,195 @@
+{
+  "success": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "_id": "6ab7ab2345eb4a367e57586c",
+      "name": "Tania Ahmed",
+      "title": "Assistant Professor",
+      "designation": "Assistant Professor",
+      "initials": "TA",
+      "department": "Pharmacy",
+      "track": "Lifetime Mentor",
+      "session": "3rd Executive Committee",
+      "expertise": [],
+      "bio": "",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": "",
+        "phone": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790414166/gbcdc/advisory/jrjdcbqf47cotnqvsoxh.jpg",
+      "gradient": "from-amber-500 to-orange-500",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:23:15.563Z",
+      "updatedAt": "2026-09-26T11:23:41.209Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab79268a90bdef86723b476",
+      "name": "Gazi Ishmam Hasan",
+      "title": "Lecturer",
+      "designation": "Lecturer",
+      "initials": "GI",
+      "department": "Physics",
+      "track": "Mentor",
+      "session": "2nd Executive Committee",
+      "expertise": [],
+      "imagePosition": {
+        "x": 43,
+        "y": 17,
+        "zoom": 1.8
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/gazi-ishmam-hasan-96101a1b7/",
+        "facebook": "https://www.facebook.com/gazi.ishmamhasan/",
+        "email": "",
+        "phone": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790414674/gbcdc/advisory/hod5oaziip7h3s43mlz8.jpg",
+      "gradient": "from-amber-500 to-orange-500",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T09:37:44.584Z",
+      "updatedAt": "2026-09-26T11:22:32.398Z",
+      "__v": 0,
+      "achievements": [],
+      "bio": ""
+    },
+    {
+      "_id": "6ab7a8ed45eb4a367e575512",
+      "name": "Md. Abu Rayhan",
+      "title": "Lecturer",
+      "designation": "Lecturer",
+      "initials": "MA",
+      "department": "BMB",
+      "track": "Mentor",
+      "session": "3rd Executive Committee",
+      "expertise": [],
+      "bio": "",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "https://www.facebook.com/md.abu.rayhan.112489",
+        "email": "",
+        "phone": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790314079/gbcdc/speakers/rixbb5airwtz6n0j3q2a.jpg",
+      "gradient": "from-amber-500 to-orange-500",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:13:49.093Z",
+      "updatedAt": "2026-09-26T11:13:49.093Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7a8cd45eb4a367e5754d1",
+      "name": "Sharif Ahamed",
+      "title": "Lecturer",
+      "designation": "Lecturer",
+      "initials": "SA",
+      "department": "CSE",
+      "track": "Mentor",
+      "session": "3rd Executive Committee",
+      "expertise": [],
+      "bio": "",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "https://www.facebook.com/dipto.ahamed.7",
+        "email": "diptosharifahamed@gmail.com",
+        "phone": "01881-062304"
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790421193/gbcdc/mentors/dcxrz0sirjowhpglhqj5.jpg",
+      "gradient": "from-amber-500 to-orange-500",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:13:17.086Z",
+      "updatedAt": "2026-09-26T11:13:17.086Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab79268a90bdef86723b45e",
+      "name": "Tania Ahmed",
+      "title": "Assistant Professor",
+      "designation": "Assistant Professor",
+      "initials": "TA",
+      "department": "Pharmacy",
+      "track": "Mentor",
+      "session": "1st Executive Committee",
+      "expertise": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790414166/gbcdc/advisory/jrjdcbqf47cotnqvsoxh.jpg",
+      "gradient": "from-amber-500 to-orange-500",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T09:37:44.171Z",
+      "updatedAt": "2026-09-26T09:37:44.171Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab79268a90bdef86723b46f",
+      "name": "Tania Ahmed",
+      "title": "Assistant Professor",
+      "designation": "Assistant Professor",
+      "initials": "TA",
+      "department": "Pharmacy",
+      "track": "Mentor",
+      "session": "2nd Executive Committee",
+      "expertise": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": "",
+        "phone": ""
+      },
+      "profileUrl": "#",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790414166/gbcdc/advisory/jrjdcbqf47cotnqvsoxh.jpg",
+      "gradient": "from-amber-500 to-orange-500",
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T09:37:44.488Z",
+      "updatedAt": "2026-09-26T11:22:25.279Z",
+      "__v": 0,
+      "achievements": [],
+      "bio": ""
+    }
+  ]
+}

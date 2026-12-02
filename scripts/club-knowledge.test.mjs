@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { directAnswer } from "./api-server.mjs";
+import { directActivePersonAnswer, directAnswer, resolvedPersonFromExchange } from "./api-server.mjs";
 
 const knowledge = JSON.parse(await readFile(new URL("../data/knowledge.json", import.meta.url), "utf8"));
 
@@ -95,6 +95,25 @@ test("mehrab hossain jishan ke cheno identifies Mehrab Hossain Jishan as GBCDC G
   assert.match(result.text, /General Secretary/i);
   assert.match(result.text, /EEE/i);
   assert.ok(result.sources.some(s => s.url.includes("gbcdc.club")));
+});
+
+test("GBCDC executive follow-ups retain the person from the previous answer", () => {
+  const question = "do you know shuvo chandra?";
+  const identity = directAnswer(question, knowledge);
+  assert.match(identity.text, /Shuvo Chandra Debnath/i);
+
+  const history = [
+    { role: "user", text: question },
+    { role: "assistant", text: identity.text },
+  ];
+  const phone = directAnswer("number dau", knowledge, history);
+  assert.match(phone.text, /01956706433/);
+  assert.doesNotMatch(phone.text, /Kon jon-er info chai/i);
+
+  const entity = resolvedPersonFromExchange(question, identity, knowledge);
+  assert.equal(entity?.name, "Shuvo Chandra Debnath");
+  const email = directActivePersonAnswer("tar email dao", knowledge, entity, history);
+  assert.match(email.text, /shuvochandra999@gmail\.com/i);
 });
 
 test("hasib mir ke identifies Advocate Hasib Mir as founding president", () => {

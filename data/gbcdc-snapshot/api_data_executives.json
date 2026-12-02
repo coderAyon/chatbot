@@ -1,0 +1,1468 @@
+{
+  "success": true,
+  "statusCode": 200,
+  "data": [
+    {
+      "_id": "6a8db5d10556915d58d604a6",
+      "name": "Sheikh Muhammad Redwan",
+      "slug": "sheikh-muhammad-redwan-2nd",
+      "position": "Acting President",
+      "tier": "Acting President",
+      "initials": "SM",
+      "department": "Law",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Striving to break the limits",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787689627/gbcdc/executives/ufozlsaajbobnwbdneir.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 100,
+        "zoom": 1
+      },
+      "achievements": [
+        "Strategic operations lead"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/s-m-redwan-ahmed-988a99211",
+        "facebook": "https://www.facebook.com/SheikhMuhammadRedwan",
+        "email": "sheikhredwan20@gmail.com",
+        "phone": "01858330706"
+      },
+      "order": 2,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T20:27:11.025Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948ac",
+      "name": "Advocate Hasib Mir",
+      "slug": "advocate-hasib-mir",
+      "position": "President",
+      "tier": "President",
+      "initials": "AH",
+      "department": "Law",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Founding President of GBCDC, spearheading club formalization and institutional vision.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787679794/gbcdc/executives/ctxs8zeopijnnkrywi9g.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "Founding President of GBCDC",
+        "Established official club constitution"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/hasib-mir-418b52206",
+        "facebook": "https://www.facebook.com/hasib.mir.314375",
+        "email": "hasibmir21@gmail.com",
+        "phone": "01795-290744"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-25T20:24:24.244Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a882e8ba0bf6dd6508952db",
+      "slug": "bidita-chowdhury",
+      "__v": 0,
+      "achievements": [],
+      "bio": "Visionary leader overseeing club strategy, corporate partnerships, and institutional career accelerator initiatives across Gono Bishwabidyalay.",
+      "createdAt": "2026-08-21T10:55:09.652Z",
+      "department": "CSE",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787624349/gbcdc/executives/nmlnjiwxzvhzaorvtvnn.jpg",
+      "initials": "BC",
+      "isActive": true,
+      "name": "Bidita Chowdhury",
+      "order": 1,
+      "position": "President",
+      "session": "3rd Executive Committee",
+      "social": {
+        "linkedin": "https://linkedin.com/in/bidita-chowdhury",
+        "facebook": "https://www.facebook.com/bidita.chowdhury.2024",
+        "email": "bidita.president@gbcdc.edu.bd",
+        "phone": "01710112050"
+      },
+      "tier": "President",
+      "updatedAt": "2026-08-25T04:29:06.116Z",
+      "year": "4th Year",
+      "imagePosition": {
+        "x": 50,
+        "y": 26,
+        "zoom": 1.15
+      }
+    },
+    {
+      "_id": "6a8db5d10556915d58d604a5",
+      "name": "Rubaet Toha",
+      "slug": "rubaet-toha-2nd",
+      "position": "President",
+      "tier": "President",
+      "initials": "RT",
+      "department": "EEE",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "President of the 2nd Executive Committee (2024-2025), leading club expansion and campus career initiatives.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787718442/gbcdc/executives/qm2r5hmcczbd3cwn9vgc.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 25,
+        "zoom": 1
+      },
+      "achievements": [
+        "2nd Committee Leadership & Institutional Growth"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rubaettoha",
+        "facebook": "https://www.facebook.com/share/19T16Vujnr/",
+        "email": "rubaettoha@gmail.com",
+        "phone": "01730260403"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-26T04:27:23.593Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db9531c54a43c73fdcaaf",
+      "name": "Mehrab Hossain Jishan",
+      "slug": "mehrab-hossain-jishan",
+      "position": "General Secretary",
+      "tier": "General Secretary",
+      "initials": "MH",
+      "department": "EEE",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "Electrical & Electronic Engineering student with a strong interest in technology, leadership, and professional development. Passionate about learning, solving problems, and creating meaningful impact through innovation and teamwork.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787672914/gbcdc/executives/ywlcnecdwvuaaj07whvv.jpg",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/mehrab-hossain-jishan-5ab32432b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/19hx9ebQ6r/",
+        "email": "mehrabhossain281@gmail.com",
+        "phone": "'01846272677"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:48:35.724Z",
+      "updatedAt": "2026-08-25T15:48:35.724Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604a8",
+      "name": "Nasim Khan",
+      "slug": "nasim-khan-3981",
+      "position": "General Secretary",
+      "tier": "General Secretary",
+      "initials": "NK",
+      "department": "Chemistry",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "General Secretary steering club administration, event planning, and university relations.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787714618/gbcdc/executives/d5t2qksaube3i6f7qgp6.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "General administration and syndicate coordination"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/shomaya-khan-samira-b37616340?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/ttn.nasimkhan",
+        "email": "nasimbci095@gmail.com",
+        "phone": "01742030236"
+      },
+      "order": 4,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-26T04:45:05.579Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948b1",
+      "name": "Saifullah Mansur",
+      "slug": "saifullah-mansur",
+      "position": "General Secretary",
+      "tier": "General Secretary",
+      "initials": "SM",
+      "department": "Microbiology",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Managed official club magazines, newsletter publications, and editorial content.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787719045/gbcdc/executives/jagc7ivepyskk5rkrjpe.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 18,
+        "zoom": 1
+      },
+      "achievements": [
+        "Authored and curated inaugural GBCDC publications"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/saifullah-mansur-b53122304?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+        "facebook": "https://www.facebook.com/share/1BMB7Mxk6a/?mibextid=wwXIfr",
+        "email": "saifullah4july2000@gmail.com",
+        "phone": "01991026081"
+      },
+      "order": 6,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-26T04:37:25.883Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8ce14543d1c9b4a43c5751",
+      "name": "Nusrat Jahan Setu",
+      "slug": "nusrat-jahan-setu",
+      "position": "Vice President",
+      "tier": "Vice President",
+      "initials": "NJ",
+      "department": "Microbiology",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787617603/gbcdc/executives/cqntg1deojdisueehqaa.jpg",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 17,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/nusrat-jahan-setu?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+        "facebook": "https://www.facebook.com/share/14iv2ZkW2Kd/?mibextid=wwXIfr",
+        "email": "setuu19@gmail.com",
+        "phone": "01923530716"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T00:26:45.320Z",
+      "updatedAt": "2026-08-25T04:29:06.116Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948ad",
+      "name": "Asif Hossain",
+      "slug": "asif-hossain-1st",
+      "position": "Vice President",
+      "tier": "Vice President",
+      "initials": "AH",
+      "department": "Pharmacy",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Coordinated early club operations and foundational career bootcamps.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787763629/gbcdc/executives/vp6snpsyfoyxhkym9s5c.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "Executive operations & campus outreach lead"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/asif-hossain-58590b399",
+        "facebook": "https://www.facebook.com/share/1N1VfDhQzA/",
+        "email": "asifhossainevan@gmail.com",
+        "phone": "01322302671"
+      },
+      "order": 2,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-26T17:02:28.804Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604a7",
+      "name": "Mahinur Islam",
+      "slug": "mahinur-islam-2nd",
+      "position": "Vice President",
+      "tier": "Vice President",
+      "initials": "MI",
+      "department": "MPBME",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Miles to go before I sleep..",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787688716/gbcdc/executives/yox78x9tzvgvqkgbesmz.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 89,
+        "zoom": 1
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "",
+        "facebook": "https://www.facebook.com/mahinurislam.shakila",
+        "email": "mahinurislam334@gmail.com",
+        "phone": "01643317817"
+      },
+      "order": 3,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T20:13:16.835Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604a9",
+      "name": "Ratul Hasan",
+      "slug": "ratul-hasan-2nd",
+      "position": "Joint Secretary",
+      "tier": "Joint Secretary",
+      "initials": "RH",
+      "department": "Law",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Joint Secretary assisting in general secretarial administration and documentation.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790421259/gbcdc/executives/dnkntlsunga2yvqmhtka.png",
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "achievements": [
+        "Administrative planning and record management"
+      ],
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": "",
+        "phone": ""
+      },
+      "order": 5,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-09-26T11:14:23.938Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a86072073f23a8b06856e66",
+      "achievements": [],
+      "bio": "Managing public relations, media partnerships, and external communications to enhance GBCDC's visibility and reputation.",
+      "department": "BMB",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787618578/gbcdc/executives/xiwj6p7eahqluabri59e.jpg",
+      "initials": "MT",
+      "isActive": true,
+      "name": "Md. Tanvir Ahmmed",
+      "order": 8,
+      "position": "Joint Secretary",
+      "session": "3rd Executive Committee",
+      "slug": "md-tanvir-ahmmed",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/md-tanvir-ahmmed-117646336?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/1EjiW87NQ1/",
+        "email": "Sheikhtanvir2324@gmail.com",
+        "phone": "01874997415"
+      },
+      "tier": "Joint Secretary",
+      "year": "2nd Year",
+      "updatedAt": "2026-08-25T20:31:15.156Z",
+      "imagePosition": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1.1
+      }
+    },
+    {
+      "_id": "6a9071ed988f5bcd4c7420fa",
+      "name": "Shuvo Molla",
+      "slug": "shuvo-molla",
+      "position": "Organizing Secretary",
+      "tier": "Organizing Secretary",
+      "initials": "SM",
+      "department": "Sociology and Social Work",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "Directly involved in event planning, campus venue arrangements, and member coordination.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787850911/gbcdc/executives/rpjvuxye9vpqkzj6nimp.jpg",
+      "achievements": [
+        "Organized flagship events",
+        "Campus event management support"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 23,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/shuvo-molla/",
+        "facebook": "https://www.facebook.com/shuvo.m.779950/",
+        "email": "shuvomolla7374@gmail.com",
+        "phone": "01607065888"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-27T17:20:45.554Z",
+      "updatedAt": "2026-08-27T17:20:45.554Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948ae",
+      "name": "Nasim Khan",
+      "slug": "nasim-khan",
+      "position": "Organizing Secretary",
+      "tier": "Organizing Secretary",
+      "initials": "NK",
+      "department": "Chemistry",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Organized flagship workshops and cross-department student engagement drives.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787714866/gbcdc/executives/tcwc1zdt94xjjopj36lx.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "Organized campus-wide career bootcamps and workshops"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/nasim-khan-a45a3a342/",
+        "facebook": "https://www.facebook.com/ttn.nasimkhan",
+        "email": "nasimbci095@gmail.com",
+        "phone": "01400192193"
+      },
+      "order": 3,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-26T04:44:28.452Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604aa",
+      "name": "Mst Rafia Tasnim Rity",
+      "slug": "mst-rafia-tasnim-rity",
+      "position": "Organizing Secretary",
+      "tier": "Organizing Secretary",
+      "initials": "MR",
+      "department": "Law",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Organizing Secretary leading campus events, career summits, and volunteer operations.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787677471/gbcdc/executives/zfputximdb3t1ki06l4y.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/sakib-reza-tasni-59a641339",
+        "facebook": "https://www.facebook.com/share/1e4dabBaMj/",
+        "email": "tasnimrity25@gmail.com",
+        "phone": "01788248165"
+      },
+      "order": 6,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T17:10:51.077Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604ab",
+      "name": "Shuvo Molla",
+      "slug": "shuvo-molla-2nd",
+      "position": "Asst. Organizing Secretary",
+      "tier": "Asst. Organizing Secretary",
+      "initials": "SM",
+      "department": "Sociology and Social Work",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Assisted in event logistics, campus venue arrangements, and member coordination.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787850911/gbcdc/executives/rpjvuxye9vpqkzj6nimp.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 23,
+        "zoom": 1
+      },
+      "achievements": [
+        "Campus event logistics support",
+        "Support in organizing flagship events"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/shuvo-molla/",
+        "facebook": "https://www.facebook.com/shuvo.m.779950/",
+        "email": "shuvomolla7374@gmail.com",
+        "phone": "01607065888"
+      },
+      "order": 7,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-27T17:15:13.324Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a882e8ca0bf6dd6508952de",
+      "slug": "jahid-hasan-sany",
+      "__v": 0,
+      "achievements": [],
+      "bio": "Overseeing club fiscal allocation, corporate sponsorship auditing, event budgeting, and transparent accounting governance.",
+      "createdAt": "2026-08-21T10:55:10.091Z",
+      "department": "EEE",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787624648/gbcdc/executives/xkfjbwbfko0u01z7c8oo.jpg",
+      "initials": "JH",
+      "isActive": true,
+      "name": "Jahid Hasan Sany",
+      "order": 4,
+      "position": "Treasurer",
+      "session": "3rd Executive Committee",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/jahid-hasan-sunny-5137a432b/",
+        "facebook": "https://www.facebook.com/Jahid.sany.41",
+        "email": "jahidsunny601@gmail.com",
+        "phone": "01875878970"
+      },
+      "tier": "Treasurer",
+      "updatedAt": "2026-08-25T04:29:06.116Z",
+      "year": "3rd Year",
+      "imagePosition": {
+        "x": 50,
+        "y": 68,
+        "zoom": 1.45
+      }
+    },
+    {
+      "_id": "6a8db5d10556915d58d604ac",
+      "name": "Kazi Atahar Hossain",
+      "slug": "kazi-atahar-hossain-2nd",
+      "position": "Treasurer",
+      "tier": "Treasurer",
+      "initials": "KA",
+      "department": "Chemistry",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Managed club finances, budget auditing, and financial transparency.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787735805/gbcdc/executives/gd2osgsetujm3fityeda.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "Financial auditing and transparent accounting"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/atahar-hashemi-936b0926b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/1E9vfPWRaH/",
+        "email": "hathar152@gmail.com",
+        "phone": "01533322156"
+      },
+      "order": 8,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-26T11:31:55.943Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b4",
+      "name": "Md. Naeemur Rahman Dipu",
+      "slug": "md-naeemur-rahman-dipu-8007",
+      "position": "Membership Coordinator",
+      "tier": "Membership Coordinator",
+      "initials": "MN",
+      "department": "Applied Mathematics",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Md Naeemur Rahman Dipu.\nFounding Executive Member | Former HR Secretary (2nd Committee)\nDedicated to organizational growth, student career development, and effective human resource management within GBCDC.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790420498/gbcdc/executives/aqvlxpq5ot6o1ejnw7bt.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 71,
+        "zoom": 1.1
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/naimur-rahman-025591342",
+        "facebook": "https://www.facebook.com/share/1Jg9rjre2T/",
+        "email": "naimurrahmanpi31416@gmail.com",
+        "phone": "01571776581"
+      },
+      "order": 16,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-09-26T11:01:43.442Z",
+      "__v": 0
+    },
+    {
+      "_id": "6ab7a9ff45eb4a367e57569e",
+      "name": "Dipro Saha",
+      "slug": "dipro-saha",
+      "position": "Media Secretary",
+      "tier": "Media Secretary",
+      "initials": "DS",
+      "department": "CSE",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "Passionate Computer Science & Engineering student at Gono Bishwabidyalay, combining technical expertise in web development with creative direction. As Media Secretary for the Gono Bishwabidyalay Career Development Club (GBCDC), I manage digital presence, media strategies, and content creation while building modern web experiences.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790421498/gbcdc/executives/yz6mm6p55f35mmucf6mr.png",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1.05
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/dipro-saha-44b152384?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/1DR8EutGFV/",
+        "email": "diprosaha3@gmail.com",
+        "phone": "01821646983"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-09-26T11:18:23.002Z",
+      "updatedAt": "2026-09-26T11:18:23.002Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948b0",
+      "name": "Sheikh Muhammad Redwan",
+      "slug": "sheikh-muhammad-redwan",
+      "position": "Media Secretary",
+      "tier": "Media Secretary",
+      "initials": "SM",
+      "department": "Law",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Striving to break the limits",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787689627/gbcdc/executives/ufozlsaajbobnwbdneir.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 100,
+        "zoom": 1
+      },
+      "achievements": [
+        "Spearheaded club media campaigns and visual identity"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/s-m-redwan-ahmed-988a99211",
+        "facebook": "https://www.facebook.com/SheikhMuhammadRedwan",
+        "email": "redwanswine2021@gmail.com",
+        "phone": "01858330706"
+      },
+      "order": 5,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-25T20:30:37.992Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604ae",
+      "name": "Shomaya Khan Samira",
+      "slug": "shomaya-khan-samira",
+      "position": "Office Secretary",
+      "tier": "Office Secretary",
+      "initials": "SK",
+      "department": "BMB",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Managed club office archives, member records, and official circulars.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787683457/gbcdc/executives/xrua60er3s1ufjnuqtfe.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 59,
+        "zoom": 1
+      },
+      "achievements": [
+        "Office management and member directory archiving"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/shomaya-khan-samira-b37616340?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/182UrjTeRL/",
+        "email": "samirakhan2867@gmail.com",
+        "phone": "01871469692"
+      },
+      "order": 10,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T18:44:21.007Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b3",
+      "name": "Mobinul Islam Rasa",
+      "slug": "mobinul-islam-rasa-2nd",
+      "position": "Media Secretary",
+      "tier": "Media Secretary",
+      "initials": "MI",
+      "department": "Chemistry",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Spearheaded photography, videography, and social media branding.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790421293/gbcdc/executives/v3f2hfi64kvavj7426nn.png",
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "achievements": [
+        "Media coverage for 20+ campus workshops"
+      ],
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": "",
+        "phone": ""
+      },
+      "order": 15,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-09-26T11:14:57.289Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b5",
+      "name": "Nusrat Jahan Setu",
+      "slug": "nusrat-jahan-setu-2nd",
+      "position": "Cultural Affairs Secretary",
+      "tier": "Cultural Affairs Secretary",
+      "initials": "NJ",
+      "department": "Microbiology",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Organized cultural gala evenings, networking dinners, and leadership recognition ceremonies.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787617603/gbcdc/executives/cqntg1deojdisueehqaa.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 17,
+        "zoom": 1
+      },
+      "achievements": [
+        "Cultural gala and annual handover ceremony lead"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/nusrat-jahan-setu?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+        "facebook": "https://www.facebook.com/share/14iv2ZkW2Kd/?mibextid=wwXIfr",
+        "email": "setuu19@gmail.com",
+        "phone": "01923530716"
+      },
+      "order": 17,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T19:05:25.575Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a86072073f23a8b06856e65",
+      "achievements": [
+        "Launched 6 training tracks",
+        "Trained 300+ students",
+        "Industry curriculum alignment"
+      ],
+      "bio": "Designing and delivering comprehensive training programs that prepare members with real-world professional skills.",
+      "department": "CSE",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787617963/gbcdc/executives/qwvd4jvrswn7t7jfpfxh.jpg",
+      "initials": "MA",
+      "isActive": true,
+      "name": "Md. Abrar Faiyaj Khan",
+      "order": 7,
+      "position": "HR Secretary",
+      "session": "3rd Executive Committee",
+      "slug": "md-abrar-faiyaj-khan",
+      "social": {
+        "linkedin": "",
+        "facebook": "",
+        "email": "mdabrarfaiyajkhantanim@gmail.com",
+        "phone": "01742030236"
+      },
+      "tier": "HR Secretary",
+      "year": "3rd Year",
+      "imagePosition": {
+        "x": 77,
+        "y": 55,
+        "zoom": 1.2
+      },
+      "updatedAt": "2026-08-25T04:29:06.116Z"
+    },
+    {
+      "_id": "6a860406604f0361954dedcd",
+      "name": "Shuvo Chandra Debnath",
+      "slug": "shuvo-chandra-debnath",
+      "position": "IT Secretary",
+      "tier": "IT Secretary",
+      "initials": "SC",
+      "department": "CSE",
+      "year": "4th Year",
+      "session": "3rd Executive Committee",
+      "bio": "Coordinating club operations and program excellence across all departments.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1789054894/gbcdc/executives/cisimtvpao0tkhxys8iv.jpg",
+      "achievements": [
+        "Increased member engagement by 40%"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/shuvo-chandra-debnath/",
+        "facebook": "https://www.facebook.com/shuvo.chandra.debnath.999",
+        "email": "shuvochandra999@gmail.com",
+        "phone": "01956706433"
+      },
+      "order": 2,
+      "isActive": true,
+      "createdAt": "2026-08-19T19:29:10.732Z",
+      "updatedAt": "2026-09-10T15:41:37.021Z",
+      "__v": 0,
+      "imagePosition": {
+        "x": 77,
+        "y": 21,
+        "zoom": 1
+      }
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948af",
+      "name": "Bidita Chowdhury",
+      "slug": "bidita-chowdhury-0357",
+      "position": "IT Secretary",
+      "tier": "IT Secretary",
+      "initials": "BC",
+      "department": "CSE",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Visionary leader overseeing club strategy, corporate partnerships, and institutional career accelerator initiatives across Gono Bishwabidyalay.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787624349/gbcdc/executives/nmlnjiwxzvhzaorvtvnn.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 26,
+        "zoom": 1.15
+      },
+      "achievements": [
+        "Established early club IT architecture & digital communications"
+      ],
+      "social": {
+        "linkedin": "https://linkedin.com/in/bidita-chowdhury",
+        "facebook": "https://www.facebook.com/bidita.chowdhury.2024",
+        "email": "bidita.president@gbcdc.edu.bd",
+        "phone": "01710112050"
+      },
+      "order": 4,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-25T20:23:59.625Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b1",
+      "name": "Mahdy Hasan",
+      "slug": "mahdy-hasan",
+      "position": "IT Secretary",
+      "tier": "IT Secretary",
+      "initials": "MH",
+      "department": "BMB",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Maintained IT infrastructure, club portal development, and design workflows.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787682590/gbcdc/executives/wqbibgxdu11i1kvel2xa.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "Digital operations and web presence maintenance"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/mahdy-mahan1010/",
+        "facebook": "https://www.facebook.com/mahdy.hasan.3388/",
+        "email": "imammahsan83@gmail.com",
+        "phone": "01980400333"
+      },
+      "order": 13,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T18:29:54.116Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8df9584e99381cac65086c",
+      "name": "Mahinur Islam",
+      "slug": "mahinur-islam",
+      "position": "Communication Secretary",
+      "tier": "Communication Secretary",
+      "initials": "MI",
+      "department": "MBPME",
+      "year": "",
+      "session": "1st Executive  Committee",
+      "bio": "Miles to go before I sleep..",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787688716/gbcdc/executives/yox78x9tzvgvqkgbesmz.jpg",
+      "achievements": [
+        "Media coverage for 10+ campus workshops"
+      ],
+      "imagePosition": {
+        "x": 50,
+        "y": 89,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/mazharul-islam-raiyan",
+        "facebook": "https://www.facebook.com/mahinurislam.shakila",
+        "email": "mahinurislam334@gmail.com",
+        "phone": "01643317817"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T20:21:44.829Z",
+      "updatedAt": "2026-08-25T20:21:44.829Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8d4290c0466020b0b0bed5",
+      "name": "MD. Nayeemur Rahman",
+      "slug": "md-nayeemur-rahman",
+      "position": "Communication Secretary",
+      "tier": "Communication Secretary",
+      "initials": "MN",
+      "department": "CSE",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790445746/gbcdc/executives/vaqhp6x7gmsd0horygqp.webp",
+      "achievements": [],
+      "imagePosition": {
+        "x": 0,
+        "y": 0,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/md-nayeemur-rahman-760144379",
+        "facebook": "https://www.facebook.com/share/19MdDNTBVF/",
+        "email": "nayeemur2024@icloud.com",
+        "phone": "01772466468"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T07:21:52.424Z",
+      "updatedAt": "2026-09-26T18:02:31.491Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b2",
+      "name": "Bidita Chowdury",
+      "slug": "bidita-chowdury",
+      "position": "Communication Secretary",
+      "tier": "Communication Secretary",
+      "initials": "BC",
+      "department": "CSE",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Directed external communications, press releases, and campus announcements.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787624349/gbcdc/executives/nmlnjiwxzvhzaorvtvnn.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 26,
+        "zoom": 1.15
+      },
+      "achievements": [
+        "Campus-wide communication strategy lead"
+      ],
+      "social": {
+        "linkedin": "https://linkedin.com/in/bidita-chowdhury",
+        "facebook": "https://www.facebook.com/bidita.chowdhury.2024",
+        "email": "chowdhurybidita31@gmail.com",
+        "phone": "01710112050"
+      },
+      "order": 14,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-26T05:54:34.511Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8dd9f67f1944ea5a630514",
+      "name": "Sakib Reza Tasni",
+      "slug": "sakib-reza-tasni",
+      "position": "Publication Secretary",
+      "tier": "Publication Secretary",
+      "initials": "SR",
+      "department": "Chemistry",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787681266/gbcdc/executives/awtkwsxdtn6eumoya2l4.jpg",
+      "achievements": [],
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/sakib-reza-tasni-59a641339",
+        "facebook": "https://www.facebook.com/share/1C66QpBWUD/",
+        "email": "sakibrezatasni671@gmail.com",
+        "phone": "01819077671"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T18:07:50.081Z",
+      "updatedAt": "2026-08-25T18:08:26.885Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b0",
+      "name": "MD. Tanvir Ahmmed",
+      "slug": "md-tanvir-ahmmed-2nd",
+      "position": "Publication Secretary",
+      "tier": "Publication Secretary",
+      "initials": "MT",
+      "department": "BMB",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Curated club newsletters, annual career guides, and print publications.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787618578/gbcdc/executives/xiwj6p7eahqluabri59e.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1.1
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/md-tanvir-ahmmed-117646336?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/1EjiW87NQ1/",
+        "email": "Sheikhtanvir2324@gmail.com",
+        "phone": "01874997415"
+      },
+      "order": 12,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T19:00:03.805Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8ce383e5f649775560261b",
+      "name": "Mazharul Islam",
+      "slug": "mazharul-islam",
+      "position": "Corporate Affairs Secretary",
+      "tier": "Corporate Affairs Secretary",
+      "initials": "MI",
+      "department": "CSE",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787679489/gbcdc/executives/vla5kf0nwffmnyozcykt.jpg",
+      "achievements": [],
+      "imagePosition": {
+        "x": 61,
+        "y": 92,
+        "zoom": 1.1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/mazharul-islam-raiyan",
+        "facebook": "https://www.facebook.com/mazharul.islam.raiyan?mibextid=wwXIfr&mibextid=wwXIfr",
+        "email": "mazharulraiyan@gmail.com",
+        "phone": "01997841504"
+      },
+      "order": 1,
+      "isActive": true,
+      "createdAt": "2026-08-25T00:36:19.452Z",
+      "updatedAt": "2026-08-25T17:38:11.608Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948b2",
+      "name": "Rubaet Toha",
+      "slug": "rubaet-toha",
+      "position": "Corporate Affairs Secretary",
+      "tier": "Corporate Affairs Secretary",
+      "initials": "RT",
+      "department": "EEE",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Established corporate bridges and career workshop partnerships with industry experts.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787718442/gbcdc/executives/qm2r5hmcczbd3cwn9vgc.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 25,
+        "zoom": 1
+      },
+      "achievements": [
+        "Facilitated corporate mentorship connections and keynote seminars"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rubaettoha",
+        "facebook": "https://www.facebook.com/share/19T16Vujnr/",
+        "email": "rubaettoha@gmail.com",
+        "phone": "01730260403"
+      },
+      "order": 7,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-26T04:40:54.815Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604af",
+      "name": "Mehrab Hossain Jishan",
+      "slug": "mehrab-hossain-jishan-2nd",
+      "position": "Corporate Affairs Secretary",
+      "tier": "Corporate Affairs Secretary",
+      "initials": "MH",
+      "department": "EEE",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Electrical & Electronic Engineering student with a strong interest in technology, leadership, and professional development. Passionate about learning, solving problems, and creating meaningful impact through innovation and teamwork.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787672914/gbcdc/executives/ywlcnecdwvuaaj07whvv.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "achievements": [
+        "Corporate sponsor acquisition and employer relations"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/mehrab-hossain-jishan-5ab32432b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/19hx9ebQ6r/",
+        "email": "mehrabhossain281@gmail.com",
+        "phone": "'01846272677"
+      },
+      "order": 11,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T18:16:39.312Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a86072073f23a8b06856e6a",
+      "achievements": [
+        "Led university-wide health drive",
+        "Wellness workshop coordinator"
+      ],
+      "bio": "Coordinates health and wellness programs for club members. Strong advocate for work-life balance in career growth.",
+      "department": "Pharmacy",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787839729/gbcdc/executives/qdp2hjkydr3uvl0bxxqu.jpg",
+      "initials": "MA",
+      "isActive": true,
+      "name": "Md.Monim Ahamed",
+      "order": 1,
+      "position": "Executive Member",
+      "session": "3rd Executive Committee",
+      "slug": "mdmonim-ahamed",
+      "social": {
+        "linkedin": "",
+        "facebook": "https://www.facebook.com/mdmonim.ahamed.7",
+        "email": "mohammadmonim87@gmail.com",
+        "phone": ""
+      },
+      "tier": "Executive Member",
+      "year": "3rd Year",
+      "imagePosition": {
+        "x": 58,
+        "y": 54,
+        "zoom": 1.2
+      },
+      "updatedAt": "2026-08-27T14:08:52.011Z"
+    },
+    {
+      "_id": "6a86072073f23a8b06856e69",
+      "achievements": [],
+      "bio": "Thinking like a proton and stay positive. [Unveiling the Molecular Basis of Life | BMB Student | Works at Excellence Bangladesh & GBCDC | Future Researcher | ECA Enthusiasts ]",
+      "department": "BMB",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787625791/gbcdc/executives/ytkmoyyldl4sjbva7qda.jpg",
+      "initials": "MR",
+      "isActive": true,
+      "name": "Md.Abdur Rahman",
+      "order": 2,
+      "position": "Executive Member",
+      "session": "3rd Executive Committee",
+      "slug": "mdabdur-rahman",
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/md-abdur-rahman-542769378?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/199FgXo9sw/",
+        "email": "1621abdurrahman@gmail.com",
+        "phone": ""
+      },
+      "tier": "Executive Member",
+      "year": "2nd Year",
+      "imagePosition": {
+        "x": 50,
+        "y": 8,
+        "zoom": 1
+      },
+      "updatedAt": "2026-08-25T09:59:22.648Z"
+    },
+    {
+      "_id": "6a8d6747bc67c79b194d5331",
+      "name": "Nabila Hossen Suchi",
+      "slug": "nabila-hossen-suchi",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "NH",
+      "department": "BMB",
+      "year": "",
+      "session": "3rd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787671413/gbcdc/executives/sklwixeueorclqeubeq3.jpg",
+      "achievements": [],
+      "imagePosition": {
+        "x": 100,
+        "y": 59,
+        "zoom": 1.1
+      },
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/nabila-hossen-suchi-73137a35a",
+        "facebook": "https://www.facebook.com/Nabilasuchi000",
+        "email": "nabilasuchi628@gmail.com",
+        "phone": "'01619953093"
+      },
+      "order": 3,
+      "isActive": true,
+      "createdAt": "2026-08-25T09:58:31.483Z",
+      "updatedAt": "2026-08-25T15:23:38.213Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948b3",
+      "name": "Kazi Atahar Hossain",
+      "slug": "kazi-atahar-hossain",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "KA",
+      "department": "Chemistry",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Actively coordinated student recruitment and workshop logistics.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787735805/gbcdc/executives/gd2osgsetujm3fityeda.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 0,
+        "zoom": 1
+      },
+      "achievements": [
+        "Core event planning and volunteer coordination"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/mehrab-hossain-jishan-5ab32432b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/share/19hx9ebQ6r/",
+        "email": "hathar152@gmail.com",
+        "phone": "'01846272677"
+      },
+      "order": 8,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-26T11:41:46.341Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948b4",
+      "name": "Md. Naeemur Rahman Dipu",
+      "slug": "md-naeemur-rahman-dipu",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "MN",
+      "department": "Applied Mathematics",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Md Naeemur Rahman Dipu.\nFounding Executive Member | Former HR Secretary (2nd Committee)\nDedicated to organizational growth, student career development, and effective human resource management within GBCDC.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1790420363/gbcdc/executives/msaihfzwtamwiwwkmh5r.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 69,
+        "zoom": 1.15
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/naimur-rahman-025591342",
+        "facebook": "https://www.facebook.com/share/1Jg9rjre2T/",
+        "email": "naimurrahmanpi31416@gmail.com",
+        "phone": "01571776581"
+      },
+      "order": 9,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-09-26T10:59:28.950Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db4fc61ba5ddd71d948b6",
+      "name": "Tanvir Ahmmed",
+      "slug": "tanvir-ahmmed",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "TA",
+      "department": "CSE",
+      "year": "Alumni",
+      "session": "1st Executive  Committee",
+      "bio": "Organized career seminars and provided operational support across all initiatives.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787678081/gbcdc/executives/kxqhhpdtypjwo0x743z4.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 20,
+        "zoom": 1
+      },
+      "achievements": [
+        "Operational execution of annual career summits"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/md-tanvir-ahmmed-117646336",
+        "facebook": "https://www.facebook.com/share/1EjiW87NQ1/",
+        "email": "sheikhtanvir2324@gmail.com",
+        "phone": "01874997415"
+      },
+      "order": 11,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:30:04.266Z",
+      "updatedAt": "2026-08-25T20:23:53.494Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b7",
+      "name": "Anamika Bhowmik",
+      "slug": "anamika-bhowmik-2nd",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "AB",
+      "department": "English",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787763331/gbcdc/executives/g9pds8wqm8nnhuqhfbz9.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 77,
+        "zoom": 1.15
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "",
+        "facebook": "https://www.facebook.com/share/18dUBnp5Nn/?mibextid=wwXIfr",
+        "email": "anamikabhowmik650@gmail.com",
+        "phone": "01797438650"
+      },
+      "order": 19,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-26T16:55:36.286Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b8",
+      "name": "Rafia Sultana",
+      "slug": "rafia-sultana",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "RS",
+      "department": "MPBME",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "Assisted in technical seminars, science tracks, and member support.",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787718856/gbcdc/executives/pzklpjyzlcnekw25ngwk.jpg",
+      "imagePosition": {
+        "x": 24,
+        "y": 80,
+        "zoom": 1.25
+      },
+      "achievements": [
+        "Seminar management support"
+      ],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/rafia-sultana-rifa-a37533294?utm_source=share_via&utm_content=profile&utm_medium=member_androidhttps",
+        "facebook": "https://www.facebook.com/share/1bQcm8VNNJ/",
+        "email": "skrafiarifa@gmail.com",
+        "phone": "01775913721"
+      },
+      "order": 20,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-26T04:34:18.132Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604b9",
+      "name": "Jannatul Soad",
+      "slug": "jannatul-soad",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "JS",
+      "department": "Pharmacy",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787678239/gbcdc/executives/vx4kbvqzemsqbkglwmod.jpg",
+      "imagePosition": {
+        "x": 0,
+        "y": 100,
+        "zoom": 1.05
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/jannatul-firdaous-soad?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+        "facebook": "https://www.facebook.com/jannatul.firdaous.980",
+        "email": "jfsoad1197@gmail.com",
+        "phone": "01902492212"
+      },
+      "order": 21,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T17:17:57.270Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604ba",
+      "name": "Jahid Hasan Suny",
+      "slug": "jahid-hasan-suny-2nd",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "JH",
+      "department": "EEE",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1787624648/gbcdc/executives/xkfjbwbfko0u01z7c8oo.jpg",
+      "imagePosition": {
+        "x": 50,
+        "y": 68,
+        "zoom": 1.45
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/jahid-hasan-sunny-5137a432b/",
+        "facebook": "https://www.facebook.com/Jahid.sany.41",
+        "email": "jahidsunny601@gmail.com",
+        "phone": "01875878970"
+      },
+      "order": 22,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-08-25T19:13:47.939Z",
+      "__v": 0
+    },
+    {
+      "_id": "6a8db5d10556915d58d604bb",
+      "name": "Shuvo Chandra Deb Nath",
+      "slug": "shuvo-chandra-deb-nath-2nd",
+      "position": "Executive Member",
+      "tier": "Executive Member",
+      "initials": "SC",
+      "department": "CSE",
+      "year": "Alumni",
+      "session": "2nd Executive Committee",
+      "bio": "",
+      "image": "https://res.cloudinary.com/udgavkiw/image/upload/v1789054972/gbcdc/executives/ngnkxgyzunqfzrlgy0ms.jpg",
+      "imagePosition": {
+        "x": 77,
+        "y": 18,
+        "zoom": 1
+      },
+      "achievements": [],
+      "social": {
+        "linkedin": "https://www.linkedin.com/in/shuvo-chandra-debnath/",
+        "facebook": "https://www.facebook.com/shuvo.chandra.debnath.999",
+        "email": "shuvochandra999@gmail.com",
+        "phone": "01956706433"
+      },
+      "order": 23,
+      "isActive": true,
+      "createdAt": "2026-08-25T15:33:37.561Z",
+      "updatedAt": "2026-09-10T15:42:54.261Z",
+      "__v": 0
+    }
+  ]
+}
